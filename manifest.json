@@ -1,0 +1,4049 @@
+{
+ "title": "STRATA / 层跃",
+ "project": {
+  "software": "Blender 5.2.2 LTS",
+  "file": "01_project/Strata.blend",
+  "engine": "Cycles",
+  "render_device": "OPTIX",
+  "saved_device": "CPU",
+  "frame_range": [
+   1,
+   576
+  ],
+  "fps": 24,
+  "resolution": [
+   1920,
+   1080
+  ],
+  "seconds": 24,
+  "sequence": "04_render/Sxx/Sxx_####.png",
+  "depth": "RGB 16 bit/channel",
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.12,
+  "adaptive": 0.048,
+  "denoised": true,
+  "seed": 171,
+  "external_assets": [],
+  "dependencies": [],
+  "external_fonts": [],
+  "linked_libraries": [],
+  "addons": [],
+  "source": "02_assets/object_list.csv"
+ },
+ "animation": {
+  "cache": "03_cache/Playback.txt",
+  "bake": "6 bones plus 3 per-frame cameras, native F-curves, CSV and Alembic cross-checks",
+  "dynamics": "Kinematic assembly only. No cloth, fluid, particle, rigid-body, node simulation or external physics solver.",
+  "datums": "03_cache/Alignment.csv",
+  "abc": [
+   {
+    "file": "S01_assembly.abc",
+    "bytes": 1094688,
+    "meshes": 10,
+    "frames": 96,
+    "first_vertex_samples": 960,
+    "max_point_mm": 0,
+    "max_camera_matrix_error": 2.384185791015625e-07
+   },
+   {
+    "file": "S02_assembly.abc",
+    "bytes": 1307695,
+    "meshes": 10,
+    "frames": 288,
+    "first_vertex_samples": 2880,
+    "max_point_mm": 0,
+    "max_camera_matrix_error": 1.7881393432617188e-07
+   },
+   {
+    "file": "S03_assembly.abc",
+    "bytes": 1229336,
+    "meshes": 10,
+    "frames": 192,
+    "first_vertex_samples": 1920,
+    "max_point_mm": 0,
+    "max_camera_matrix_error": 2.384185791015625e-07
+   }
+  ]
+ },
+ "media": {
+  "master": "07_output/Strata_1080p24.mp4",
+  "encoder": "FFmpeg 9.0.2 / libx264",
+  "post": "Straight cuts, no external edit suite",
+  "sound": false,
+  "probe": {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1920,
+   "height": 1080,
+   "pix_fmt": "yuv420p",
+   "color_range": "tv",
+   "color_space": "bt709",
+   "color_transfer": "iec61966-2-1",
+   "color_primaries": "bt709",
+   "r_frame_rate": "24/1",
+   "avg_frame_rate": "24/1",
+   "duration": "24.000000",
+   "nb_read_frames": "576"
+  },
+  "proxies": [
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "4.000000",
+    "nb_read_frames": "96"
+   },
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "12.000000",
+    "nb_read_frames": "288"
+   },
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "8.000000",
+    "nb_read_frames": "192"
+   }
+  ]
+ },
+ "rights": {
+  "creator": "AbuMotionStudio",
+  "recipient": "Designated commissioning party and end customer only",
+  "third_party_assets": [],
+  "terms": "Rights.txt",
+  "bom": "BOM.csv",
+  "details": "Signed-in order thread and encrypted archive"
+ },
+ "inspection": {
+  "scene": {
+   "build": "5.2.2 LTS",
+   "build_hash": "d13f752e3b9c",
+   "scenes": [
+    {
+     "shot": "S01",
+     "range": [
+      1,
+      96
+     ],
+     "objects": 233,
+     "camera": "CAM_S01",
+     "keys_per_fcurve": 96,
+     "path_m": 0.410603,
+     "min_floor_mm": 6.025386042892933,
+     "output": "//../04_render/S01/S01_",
+     "samples": 12,
+     "seed": 171
+    },
+    {
+     "shot": "S02",
+     "range": [
+      97,
+      384
+     ],
+     "objects": 233,
+     "camera": "CAM_S02",
+     "keys_per_fcurve": 288,
+     "path_m": 2.699105,
+     "min_floor_mm": 29.039863497018814,
+     "output": "//../04_render/S02/S02_",
+     "samples": 12,
+     "seed": 171
+    },
+    {
+     "shot": "S03",
+     "range": [
+      385,
+      576
+     ],
+     "objects": 233,
+     "camera": "CAM_S03",
+     "keys_per_fcurve": 192,
+     "path_m": 1.037571,
+     "min_floor_mm": 0.025384128093719482,
+     "output": "//../04_render/S03/S03_",
+     "samples": 12,
+     "seed": 171
+    }
+   ],
+   "armature": "STRATA  /  Motion spine",
+   "bones": [
+    "Crown",
+    "Insole",
+    "Deck",
+    "Foam",
+    "Fork",
+    "Rubber"
+   ],
+   "keys": 3456,
+   "missing": [],
+   "external_libraries": 0,
+   "external_scripts": 0,
+   "materials": 15,
+   "move_test": true,
+   "max_return_mm": 1.862645149230957e-06,
+   "min_axis_gap_mm": -1.4901161193847656e-05,
+   "min_floor_mm": 0.025384128093719482,
+   "last_frame_clearance_mm": 0.025384128093719482,
+   "cut_step_mm": {
+    "96": 1.1261478066444397,
+    "384": 0.0
+   },
+   "gaps": {
+    "1": [
+     0.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "96": [
+     0.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "97": [
+     0.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "168": [
+     25.76393,
+     18.20515,
+     9.91167,
+     1.00151,
+     -1e-05
+    ],
+    "240": [
+     29.0,
+     31.0,
+     40.00001,
+     43.00001,
+     28.42914
+    ],
+    "264": [
+     29.0,
+     31.0,
+     40.00001,
+     43.00001,
+     31.99998
+    ],
+    "330": [
+     29.0,
+     31.0,
+     40.00001,
+     43.00001,
+     31.99998
+    ],
+    "353": [
+     29.0,
+     31.0,
+     40.00001,
+     43.00001,
+     31.99998
+    ],
+    "384": [
+     29.0,
+     31.0,
+     40.00001,
+     43.00001,
+     31.99998
+    ],
+    "385": [
+     29.0,
+     31.0,
+     40.00001,
+     43.00001,
+     31.99998
+    ],
+    "480": [
+     16.90672,
+     10.14632,
+     4.54621,
+     0.17259,
+     1e-05
+    ],
+    "525": [
+     0.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "528": [
+     0.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "564": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "576": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "relocated_on_same_host": true,
+  "compare": [
+   {
+    "shot": "S01",
+    "frame": 48,
+    "frame_hash": "05cfe353d239cd2560067134e816cf8d2f86fdabc586b6a0b053d12eac13eea7",
+    "cpu_hash": "43821ac4667fb5e8799f5c61e486de1481e75022882fdc32912007569556e32e",
+    "mae_255": 0.0042988997884094715,
+    "psnr_db": 73.79721216048274
+   },
+   {
+    "shot": "S02",
+    "frame": 240,
+    "frame_hash": "cde8421295c7afe577f5d109652d7aeaeca6b3a4d30eab3595c612305d45ff55",
+    "cpu_hash": "444bf7b1a50b7fdc614f3365720b08cef1e6595fe2f894bbb1a8b13e8614e763",
+    "mae_255": 0.003583114128559828,
+    "psnr_db": 74.24594005978678
+   },
+   {
+    "shot": "S03",
+    "frame": 480,
+    "frame_hash": "2bf41918a1ddfc9258ad6b5341b1fbe63733e9f2160e02d348c1ed754dcf9c01",
+    "cpu_hash": "c6bd4c9aa11db3a7a86e62f029fe4a822674eaaa3eff038d355bd2820de7de1c",
+    "mae_255": 0.0028968853875994682,
+    "psnr_db": 76.36350993717909
+   }
+  ],
+  "motion": {
+   "distinct_decoded_frames": 576,
+   "pairs": 573,
+   "skipped_cuts": [
+    97,
+    385
+   ],
+   "highest_gray_MAD": 39.23988,
+   "peak_whole_frame_luma_change": 6.2453,
+   "min_track_fraction": 0.45918,
+   "peak_frames": [
+    368,
+    367,
+    369,
+    366,
+    370,
+    365,
+    371,
+    372
+   ],
+   "lowest_tracks": [
+    366,
+    365,
+    368,
+    370,
+    334,
+    367,
+    361,
+    346
+   ]
+  },
+  "notes": "08_preview/Build_check.txt"
+ },
+ "archive": {
+  "name": "Strata_00_Studio.zip",
+  "sha256": "caf20daf4ecf6ac0837ea9df96508fa9066d87a3c6367435adce6ea9410c955f",
+  "access": "Download this AES ZIP directly. Extraction key is already in the order thread. Each additional 96-frame sequence is in release v1.0."
+ },
+ "inventory": [
+  {
+   "path": "01_project/Strata.blend",
+   "bytes": 1061984,
+   "sha256": "e27d53b7b8a0175c9faadc9a0d4284b394d0225d4893c7328ab9104bea99cce0",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "02_assets/Inventory.txt",
+   "bytes": 464,
+   "sha256": "7b4af90305687747280086a2a884098ce999ad67ef8679591cea58c92b89a75d",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "02_assets/object_list.csv",
+   "bytes": 16438,
+   "sha256": "7edccbdff994c2e2eadcc29025d9821505d3025e886be54059f05aae6215ef65",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/Alignment.csv",
+   "bytes": 4266,
+   "sha256": "8ee91c80df1865177676cb3ddd0ffc856ef5a5ebc54ab739dd67947db7f1eecc",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/Playback.txt",
+   "bytes": 1548,
+   "sha256": "87b480a7a2cebfc2909bf115c14ca655d6dc1442e8303d5e9aee18d010cae3ba",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/S01_assembly.abc",
+   "bytes": 1094688,
+   "sha256": "c6d177c7e65df05efd6a9afc9c515bf481c7072175a3604fc381a7642df6e676",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/S01_tracks.csv",
+   "bytes": 13565,
+   "sha256": "26dc83cb34615f69b382b841449d86e64712e260e5804687e571fe4fd4b6dc65",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/S02_assembly.abc",
+   "bytes": 1307695,
+   "sha256": "a41b2ad5c93e58441b39078317381d4a78849108c958de2a8b114adc2ab3e2a8",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/S02_tracks.csv",
+   "bytes": 43448,
+   "sha256": "2d28c54c8b38ee7a29e776eab3fbe21831371797398236c8f26106bba21a0228",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/S03_assembly.abc",
+   "bytes": 1229336,
+   "sha256": "4f5934021f8ebb462f84aad3355ddc07f7bd33031b01badcd0f6409aaabd5ed0",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "03_cache/S03_tracks.csv",
+   "bytes": 28280,
+   "sha256": "bd149b6c0437a5b80ef573cc8786146609a6f4cb87e7397f704f94d08420231f",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0001.png",
+   "bytes": 8724627,
+   "sha256": "47c1ff27f69c3e8cd138065d804f10923126c4e6c8f0378620455341c21fd48f",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0002.png",
+   "bytes": 8727884,
+   "sha256": "4dcd8a626d879ab2dbfe0c28c41473a3a161f0f5f32e7a0b60f85e75bacfc580",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0003.png",
+   "bytes": 8728181,
+   "sha256": "1c0766954b6e0e444cee2bb42d06edd1d0d76438a2254c681edc32cc2109495b",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0004.png",
+   "bytes": 8734072,
+   "sha256": "b625374e80f3ef8f16eda3ead01afb0310ccd31204ce6661b66ef96adf137d72",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0005.png",
+   "bytes": 8735345,
+   "sha256": "60d18c9bd1f234a270fbd2be952182bcbc42ce8fe34129093db78d9f044f8535",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0006.png",
+   "bytes": 8737828,
+   "sha256": "2ebd463f09f501dc070784bfee6fa5e6e6b79620009654859515cfaa9b1afb41",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0007.png",
+   "bytes": 8741056,
+   "sha256": "54c6cca37d8efebeb2f2a5c8c34a63f73642a767b176fa3cc7b1a0632e016268",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0008.png",
+   "bytes": 8743167,
+   "sha256": "d3dae2e8e5c71a5d2d0efb5afd06cf945f1eebc04be7d435b716fba4860cec0c",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0009.png",
+   "bytes": 8746951,
+   "sha256": "b75d3eddfdd519da62355acdf0b5c5ffee90cbe8ef128d8c9de057f3277b6e64",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0010.png",
+   "bytes": 8749330,
+   "sha256": "018b2d89a4d2d17e8000e4d3d86cc1e178bbea1770e91596bd529dc9388dcad5",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0011.png",
+   "bytes": 8752507,
+   "sha256": "fb34ac6d5c0f7b0c937f7e25ffe638efad4b4c0662d6c09391622b9a2e096f87",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0012.png",
+   "bytes": 8754478,
+   "sha256": "270ef6a714cf7f3c55a7bafb58d04e6e1552164797a4a5336eec87800511bbdf",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0013.png",
+   "bytes": 8756660,
+   "sha256": "40b4030d174629490d0783494db12ca279e0922d07da7d6a8281d386f5d554b7",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0014.png",
+   "bytes": 8758320,
+   "sha256": "518c5ee8c4ed8283c17625b4180dbb3e0132b4f598d83d6fc9f4142c8be30218",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0015.png",
+   "bytes": 8763240,
+   "sha256": "5eab9d94a3ef7b7378ea11a68e08ee4b2b351608a3ee520b4a72af59d7604d48",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0016.png",
+   "bytes": 8767296,
+   "sha256": "b56b3f81e5b8002f85d14b666aa41772225db67df392017757f8205462feb2be",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0017.png",
+   "bytes": 8771627,
+   "sha256": "970176e31e50a1679e48fd62209c9c4ea760b56da420d611afcd92ba5f4bd7e1",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0018.png",
+   "bytes": 8774463,
+   "sha256": "58b0439ceea85facdf7053b434d701bb9eb4aa6ed216f665e59d17d48a9bb667",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0019.png",
+   "bytes": 8777406,
+   "sha256": "3cfab85a54fec15fd64a3a2513b722d65cbede0166744248d6587f470b0c5227",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0020.png",
+   "bytes": 8779986,
+   "sha256": "9db41bb69168792b6d4a1f74b26b0c6f9e9e9b7ff1537c05e2df411d8fa34483",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0021.png",
+   "bytes": 8784356,
+   "sha256": "1e549c4582289f38b9dc9a6d336f586a724c560f70ecba814fe27c850a82c395",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0022.png",
+   "bytes": 8784932,
+   "sha256": "59a442ea8a4059d19aa0a05ea51190d7bc81e9dff42cbbcb2dafc6e0ef4765b9",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0023.png",
+   "bytes": 8787222,
+   "sha256": "6d9ba5b4995984d181623e7c875c3703d7d3c1328544c3af589b45ca876b99ae",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0024.png",
+   "bytes": 8791090,
+   "sha256": "0f9d593b145d9817155932f72700196a03bea535a2eb7dc29925ae753394da5b",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0025.png",
+   "bytes": 8791491,
+   "sha256": "ecf90f468a0b389367de27f70bf7dd151119749f99c237fcdb1c8245c963ff2f",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0026.png",
+   "bytes": 8793464,
+   "sha256": "dc4540b73666f591fd0bc45a2ed24d5c0219e4266bed37f7938a7463fe238093",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0027.png",
+   "bytes": 8793625,
+   "sha256": "5f43fa7457d6f0f65e57592f19fec3fe1db0580f2cce0f448b645aef7cb88a6e",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0028.png",
+   "bytes": 8796243,
+   "sha256": "cf041cda01649d76547b348b697cd14d7bc477cc975414b8948e88e3efb14477",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0029.png",
+   "bytes": 8796957,
+   "sha256": "7d23d0a474dc32e5cff2b4f42cd15e8080542e98d6de0e1807c4bacf28c4757f",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0030.png",
+   "bytes": 8798766,
+   "sha256": "23d8fdbc380b613dc7dfebe3db67366e74f770e036d03c4199fbeeaef2322a9d",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0031.png",
+   "bytes": 8801159,
+   "sha256": "8e142ec919a229c177e21eef72e7c42eac2ea28f3ac72e6f079ce7d16fd94a4b",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0032.png",
+   "bytes": 8802351,
+   "sha256": "b32a91a4e7743640638e644bc9b4e3fb1e892e0edc49d6b0f545567498173c23",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0033.png",
+   "bytes": 8806234,
+   "sha256": "37c9af59e9315c6e10741159627d6944b2515065aab29b9a5b92138bf46e77cc",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0034.png",
+   "bytes": 8806615,
+   "sha256": "841a502cbe8548e4ef650b0738441d8c491a42f36ae1d33a655e3790cbb32dcc",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0035.png",
+   "bytes": 8808150,
+   "sha256": "2990a8d6ebd817c8a2c005e83381d40066050640cc3e8c4eb4e8b8cb1c7a52f4",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0036.png",
+   "bytes": 8810473,
+   "sha256": "926a38c4aa3befca299b76331216c35610bf3c1a645e8736f211a5fec45bab56",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0037.png",
+   "bytes": 8812157,
+   "sha256": "4d4ff1674a6feddbb5b81357bdb85ac5cccf9b24f2a331be3fca1cebf9413720",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0038.png",
+   "bytes": 8813765,
+   "sha256": "74ebf5b4d108b4aaee1362cfd46860f2e096c066887ea313e423498cb65f45e1",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0039.png",
+   "bytes": 8816162,
+   "sha256": "4fc35af9a3544ec4f3e2c800ef7b2596c61da1767bd91781ede8b0854c2cd2a9",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0040.png",
+   "bytes": 8817374,
+   "sha256": "7731a84e6c4f6c9ddaf8b7c9d309999d45c4c7177122fac24a36d52a1d5694b0",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0041.png",
+   "bytes": 8818423,
+   "sha256": "abe20cb426bd49d433224fd2ebfb9e80366de33e0c1e99ee75be6cc2531047a2",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0042.png",
+   "bytes": 8820233,
+   "sha256": "5f738c0d70d30c0accc0c39a93e44e8ab945eeb34e704c81decee4429b0ef7af",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0043.png",
+   "bytes": 8823564,
+   "sha256": "64b6f770b9fc8eb88b7fdd108e6efed980aa51add5ac848b29fd16aa1cde8049",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0044.png",
+   "bytes": 8824914,
+   "sha256": "2d39246ecb53a2e85137085c9674b9675647ab9fd8faab2a2bbbcbf6a19dc5b9",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0045.png",
+   "bytes": 8828721,
+   "sha256": "6e7aa6b28f02e7193d773b0a6efa9cfac1bfa38981139c17737d3bbe179abc42",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0046.png",
+   "bytes": 8827418,
+   "sha256": "96fdbf7c2fa23db78d810f4cf7b1c18c66c3a6c65d5b6ae0808f4a2b594c2dc1",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0047.png",
+   "bytes": 8826395,
+   "sha256": "ca39fea61c07239483f3ad7aa96d6012c735e90eccb3a9ade30333d9e6a0898a",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0048.png",
+   "bytes": 8828387,
+   "sha256": "05cfe353d239cd2560067134e816cf8d2f86fdabc586b6a0b053d12eac13eea7",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0049.png",
+   "bytes": 8832128,
+   "sha256": "bb68cc6f7a1147ec3a213ddcdf8c7c7d2dde0d7234c87da94e67e1326f92f74c",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0050.png",
+   "bytes": 8833217,
+   "sha256": "66bf0b42eca775b4a38a2dabcc914987f2458754773367426434a3fbe6d12cdf",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0051.png",
+   "bytes": 8834139,
+   "sha256": "60120c42c34ccc84df2731ce179a1c25eedd5328e76841e27e3a0bb2a32accb3",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0052.png",
+   "bytes": 8835369,
+   "sha256": "4c2bcc4b396d1aae02595dbcd02019e269bb58f7387e63f6a2027c144eeab9ed",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0053.png",
+   "bytes": 8833744,
+   "sha256": "0be73375ba9ae82bf982ef816120a465a15a7f953733047f8e919a8a472452a5",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0054.png",
+   "bytes": 8832803,
+   "sha256": "6d19cfb6319c04755df8454a59119731672013aa6a821eab38c4381eaf871bf1",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0055.png",
+   "bytes": 8831623,
+   "sha256": "7827feb3f47397aa099d2b6cf6621a912eeb933c35e1cfb9ac1c88122a60a110",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0056.png",
+   "bytes": 8832260,
+   "sha256": "27659d81c8e27ed35dc289aec3fa62e91f1b892ff740ae4288ac97f38743dd73",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0057.png",
+   "bytes": 8831045,
+   "sha256": "663a67ee8c18aa7b11d37873a700f7710af4cc119d6cb146360c3ea24d6e4eef",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0058.png",
+   "bytes": 8831819,
+   "sha256": "4abaed8c498a969a95d2b18a79b99a7b75381d6dbcc301f44c2eceedf27c1dea",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0059.png",
+   "bytes": 8831024,
+   "sha256": "4306366b742bd6b328111b6f74e6fce24d081e53f87b3734a7d5c6c6fba268c3",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0060.png",
+   "bytes": 8830558,
+   "sha256": "c75265c65f052083225751f4de86f2fd740c5df7ca81de1a9e971849daa7df28",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0061.png",
+   "bytes": 8829208,
+   "sha256": "70340564bc852e6278f5c90c33dbc70ca26ebaa6e468a852c2af19786ef62ca9",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0062.png",
+   "bytes": 8829261,
+   "sha256": "5d83099fefc86f5ef0471c58e5cf1f7eb1b1634b8f75428557cbdbfe2ec2bcfa",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0063.png",
+   "bytes": 8825635,
+   "sha256": "cdc1c7f5a9aa6a0a0f5d1887dda33b3588b586d24476b72dbd4a5bfff4847787",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0064.png",
+   "bytes": 8824224,
+   "sha256": "4306ae97cf4c90abfa4eaafb7f8a79d1f3f2b4985b9c80d1ed198c1a3040e100",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0065.png",
+   "bytes": 8825239,
+   "sha256": "20f2ff32ca1932d49561539d2f0a521d91657fce1184ee03e65fcb6c185b3f5b",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0066.png",
+   "bytes": 8823784,
+   "sha256": "5d1145563ec255f04952aee38aab0634ad5787bbd44298f786f177a917c82bbc",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0067.png",
+   "bytes": 8820486,
+   "sha256": "eadb3dab22dda6a44cb740d04de2d82af3cdcbbf9106b52a1e6abb456126d404",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0068.png",
+   "bytes": 8818356,
+   "sha256": "b872ee360483490bb57d2676a2732e15fc81a6b17a3a7841984fb38911c865a9",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0069.png",
+   "bytes": 8817392,
+   "sha256": "258ecb26849f56834d8346cd48603de1f264193de9e7f1367fe90fe4303f1db9",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0070.png",
+   "bytes": 8817268,
+   "sha256": "62d8bb00c44ccf371526edbf35c7942ab647264536b75542d9f82c65b35d0c86",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0071.png",
+   "bytes": 8815377,
+   "sha256": "18f9b0822f4e77c259b3d71122089e321aae787424d9e588b860acecd9ac8b49",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0072.png",
+   "bytes": 8812741,
+   "sha256": "aff9be52932304097f96cf8f98163a333796b407cb65b0e90b586f3842166880",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0073.png",
+   "bytes": 8811593,
+   "sha256": "71d533200e270397d1e9522a33a6e378ba1c81236b1f7812e02a42812f1d445e",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0074.png",
+   "bytes": 8808908,
+   "sha256": "c16b3eda463f57621c1d680be40160a4898d6c3e1fd64b174f9f254f97657219",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0075.png",
+   "bytes": 8806780,
+   "sha256": "df33b306726ceab394244181b434248fbf2ed89d363d6eb34b43e1e32f72b066",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0076.png",
+   "bytes": 8805237,
+   "sha256": "f669fd3d5ef75769102b978ecc1bc4cc7e8f04e2086c4b7ab8c30625c91c02ae",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0077.png",
+   "bytes": 8803212,
+   "sha256": "2ff71a8ab68a221d0224b7dca302a877713f458db833874a7847bb7a1a217b75",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0078.png",
+   "bytes": 8802040,
+   "sha256": "5d212f9eab49ec408d7d7cb0920a2b0fe0546cb59e91c2ede66482a02dcb3618",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0079.png",
+   "bytes": 8797639,
+   "sha256": "a53c7114e857c0e88167f9c8e6f483813bc2223c37d4329e976122e9d783be66",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0080.png",
+   "bytes": 8796415,
+   "sha256": "fa69213b1686004e15d11715a7f80bdecfeb8a655c78527df487418bb5ff9afd",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0081.png",
+   "bytes": 8789882,
+   "sha256": "796692a0a6f0add4dce6b630c029a740f02a78de6a4cc00d6c001ea07a875877",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0082.png",
+   "bytes": 8788135,
+   "sha256": "d3e6a9807468c64e87af1d786ee524e8a92f8c8ddb934743f162a68289b24421",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0083.png",
+   "bytes": 8784746,
+   "sha256": "24231d952d636fe8452ec7a7e24a4c890438f44acdb022ac32a7a54003914b2e",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0084.png",
+   "bytes": 8782165,
+   "sha256": "cdf9b52fbe14af41d410c54df379661aff140f360e5e0ca4503f370a5f85be33",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0085.png",
+   "bytes": 8779298,
+   "sha256": "c7a222515d5c8cebfc3b8caaee7312b480812fddb0625430ad11a7ceb356c2b6",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0086.png",
+   "bytes": 8775997,
+   "sha256": "5c5d7f433fb415500da87e3db4ce6ed06233126ef49bb4c99b9ad8fbdbe77c97",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0087.png",
+   "bytes": 8773243,
+   "sha256": "86d8f745c44be8c9e81d8c02298cfb2bed8e96f2e4938c0a462059ac9fa8ca47",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0088.png",
+   "bytes": 8768525,
+   "sha256": "9d0d0d1e926c35079a41ba4e205a43730bb87fdb6cbfbf27c455ee5368253282",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0089.png",
+   "bytes": 8766052,
+   "sha256": "3990c32bc43f6f6a4c4f5b884fc58607e579e7627e6fdb034de2d6622cc5e208",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0090.png",
+   "bytes": 8762413,
+   "sha256": "83a51effb841da30515691bb8fc12896749de2e92a2cd45241a9638d3b45fa08",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0091.png",
+   "bytes": 8758413,
+   "sha256": "51f4d545565473c40cbfd531a61d8d4891c5d9898b57b14cc0db2efc56fe24a8",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0092.png",
+   "bytes": 8750297,
+   "sha256": "33be943f78fff5f751b12ca3f49fa80ebfdf3d70195f4f397e3cb95898db0bdd",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0093.png",
+   "bytes": 8746519,
+   "sha256": "6a46f28d5d77c7c6df3774935a52400bfbbc148006dc704365831e024ba70dad",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0094.png",
+   "bytes": 8742901,
+   "sha256": "0b0ddaa9f7372d573087b5cf1e03d32dc872b4db6bd899d7c7950abd917097fd",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0095.png",
+   "bytes": 8737359,
+   "sha256": "5948946f7e785310a46da12297161d5356b80caad78f4c8a811665388b473d74",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S01/S01_0096.png",
+   "bytes": 8733964,
+   "sha256": "1ff55c9b8c9ecf3a6adad9ebaf49a4e0a387af9eada3f6df14cb1122e5130c45",
+   "archive": "Strata_01_S01_0001-0096.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0097.png",
+   "bytes": 8321580,
+   "sha256": "c3fc9a0c185a3914c09c0193f3ded3c72f081ec7db525caad2693ba8e77fa3c6",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0098.png",
+   "bytes": 8314532,
+   "sha256": "3395c03b89dc9509eb6fe3ca3b92a26fad9fed6f36646b35775e4bf62de554f6",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0099.png",
+   "bytes": 8308599,
+   "sha256": "b6a41e68176999ab6d1aa40ae09a7741e5767ab86f6cf6963c44a7e52eccc605",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0100.png",
+   "bytes": 8298242,
+   "sha256": "5eb4fc99478ede2d1d8b485b46ca8841ab2fe0332c6804bea363e3ee77777b0b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0101.png",
+   "bytes": 8291827,
+   "sha256": "7aee304eb10ba43e5c9e3057f7e4d7cbbea3b2653a332a19302bac324dbfdf99",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0102.png",
+   "bytes": 8284580,
+   "sha256": "bcf8f063db88962430f9f1a4a974b0ac50913c321f864db6a34ae207fb8d800b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0103.png",
+   "bytes": 8277162,
+   "sha256": "7fd4ac071821cfa64773ec203946c381a8c34355870b43f2fd529606091ffdc5",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0104.png",
+   "bytes": 8268741,
+   "sha256": "e75daa19da0fdf2c2be34e2ad7282e200db6317cac9a130230e14a51f49b3db4",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0105.png",
+   "bytes": 8261741,
+   "sha256": "8df60dd1b4692a6523f2d8be5d8780ef33475da11e095b3907689c45a1ea644e",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0106.png",
+   "bytes": 8256303,
+   "sha256": "f9204077ec41ae7844481ac0ff21712dc414973a6dd0321261e8c399f6287d46",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0107.png",
+   "bytes": 8250252,
+   "sha256": "3cf43cc9b512057ad683ab6d9175a68a82242e073413040a3893d435ba2e1c5a",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0108.png",
+   "bytes": 8240090,
+   "sha256": "461b829bd83482c36c283bd642b02fce83abfac8bd6b5f707f332598155a390f",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0109.png",
+   "bytes": 8233308,
+   "sha256": "29009bafe56ff33881a3f3d504d5a20cdc1565daaebc08914ec2aae9aba71fa4",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0110.png",
+   "bytes": 8229885,
+   "sha256": "38be032b7ad587c501f85e1b0cd0eb058b8c924d19f81ed3e9365dcfabccf62c",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0111.png",
+   "bytes": 8224111,
+   "sha256": "c7fcd5ec66953fae7cc0eddafa0116b0daf594d876e959db73871c14e5eaa796",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0112.png",
+   "bytes": 8218907,
+   "sha256": "9acd659efe2c872576bf522d418fe478e870db4572d899463c96ba3eceaf5db6",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0113.png",
+   "bytes": 8212863,
+   "sha256": "62a5c88436c44c48eda799fbdc8b7a2d05b10cf6fd1c0ca8ab4ce06b6181f39b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0114.png",
+   "bytes": 8209233,
+   "sha256": "4e48bd330d532febb621d8dfa1d355f69a5699edcdb099e2bceae3ad88448b0f",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0115.png",
+   "bytes": 8206238,
+   "sha256": "085dbad875b89b0d0ca4f2f4dc4160e8471d215cb02888011ea0f59b2685c0aa",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0116.png",
+   "bytes": 8202405,
+   "sha256": "39aa1ea80e8dffbe444b0e8c74e0c13154793e2c610b6830a393ac3459fc55dd",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0117.png",
+   "bytes": 8193403,
+   "sha256": "ce803147378edea4e8a52bc469450353622fb3e1ba80ec7af80c2b2f59744611",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0118.png",
+   "bytes": 8190057,
+   "sha256": "d02138955d4158eaf1056f1b43f93c9c16d7f25790d8a90e85cd9aea0734e9c0",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0119.png",
+   "bytes": 8184242,
+   "sha256": "9b15684eba009ea48d4a8778ceb3444ec409564d1757340bb5d32db302643def",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0120.png",
+   "bytes": 8178476,
+   "sha256": "7ed597d5bb7e2b19939e6afcc69410002d8a00f97fb8b1895c9380441b954671",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0121.png",
+   "bytes": 8170706,
+   "sha256": "affe18228c36dd06e8fa62d163eb787747be08da359711f9486d403be2cf111a",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0122.png",
+   "bytes": 8167542,
+   "sha256": "5bd26f568ec92223f06adc0a7e542f5728505470263784213bb34c36f56a83c5",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0123.png",
+   "bytes": 8162462,
+   "sha256": "4b78451fbe1f6cbb60d440bf1349fd7ed329e9a576c3b6954e4fe869e35acbc5",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0124.png",
+   "bytes": 8161652,
+   "sha256": "f2448d7569f54ab51e964a332407a1258dd9e0807d57a3472d84b661c5b1c008",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0125.png",
+   "bytes": 8154504,
+   "sha256": "73cdf05a54eb622aa4103ddbd5e05a812380612f100af40a981b0ac7b3819f56",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0126.png",
+   "bytes": 8151464,
+   "sha256": "f30ccee260dacdea7f6ee4fef0002671b4e21339b75870ea6f936ab123e02cf9",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0127.png",
+   "bytes": 8148609,
+   "sha256": "4c92d27512724e8b799e33eb1fe20f4a651835080574e0f17ab6eec46c59e9fe",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0128.png",
+   "bytes": 8144935,
+   "sha256": "4a1b04a6bd76657635634aa233982f1ed08c621ac4177975e0249e32e58d199c",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0129.png",
+   "bytes": 8143354,
+   "sha256": "707bfa8bf45234674f5b74006aeb3711f54df0446039db25a503f438f8242376",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0130.png",
+   "bytes": 8140938,
+   "sha256": "d438f4ae609356b8330d0b5831bacd65656d2aa7dc92a896ac7021cd26dbbe18",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0131.png",
+   "bytes": 8138575,
+   "sha256": "880d1801d7dce8629db4673c04ccea32e19fc48034a6fd08eeeb3de9257a04d1",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0132.png",
+   "bytes": 8135201,
+   "sha256": "aacc861dbfca15cf53b5d4ad9a7485a84b505004b27a6317a6942a31b8f5f786",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0133.png",
+   "bytes": 8134320,
+   "sha256": "03cf5ff907e68e3d012dc5206cc9aa8ca72db413cc3824f38e65c8f4582d1868",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0134.png",
+   "bytes": 8130489,
+   "sha256": "9251a476458158385420d989d1e6cff56acf8c8d49f0a439714f31b6867bc666",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0135.png",
+   "bytes": 8126610,
+   "sha256": "5fb90a7e3c06c940d3ac4d5c6e3e567aa4500acae1b2f1331b145bcd36903879",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0136.png",
+   "bytes": 8127168,
+   "sha256": "692f60fe2b34644d0bc298c6ca92335b3f37f5ff406f755a08d897f2c87f39de",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0137.png",
+   "bytes": 8124788,
+   "sha256": "31caf1671ddaba69c907336bbe282f124f2690dcf42b261d3526d1f00b705dfe",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0138.png",
+   "bytes": 8126623,
+   "sha256": "fa92c787d12d30a021c62e1765ffeafff391bcb01d1897f85b018b207751a287",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0139.png",
+   "bytes": 8124489,
+   "sha256": "b241d5c75876a70ee5f37cf5c376cdb06891a158c29dee3e278dc2e97c545188",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0140.png",
+   "bytes": 8124394,
+   "sha256": "a3c2ed1b3cdfda95f83259ea4711cb52edc0a255ac5bd1e79b86125a2dc4f35b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0141.png",
+   "bytes": 8122922,
+   "sha256": "0363fc5a2fa55399c5520e1d1df1d4088451afcf88dbd13c5ae7e542e8975b33",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0142.png",
+   "bytes": 8123586,
+   "sha256": "95aaaf7a943ef2a068aef4b35ce95bb84c72aac51f14e1fc92e8d00f70c7c0ee",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0143.png",
+   "bytes": 8124575,
+   "sha256": "7b1ed8db9f0f180d14c2cba7469230c52761950ea144e25b3267f20829a66dc9",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0144.png",
+   "bytes": 8124740,
+   "sha256": "34379058e951e896cfe83b974f2d834c38042f822f4e9fd0ce82936b67cc9570",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0145.png",
+   "bytes": 8127049,
+   "sha256": "e417ba9747637811f57ca048a6222c25c332b750fe63969b3f3e51be5c3b03ec",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0146.png",
+   "bytes": 8127603,
+   "sha256": "b0925351232f0350f27fefdeecc3e486bdacbc0a4d2b8a9de6bbfb9916997f0a",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0147.png",
+   "bytes": 8127568,
+   "sha256": "2231d42c35c6f216f15b6b985d16d7806eb882ec14f7f5e52160737e4659248b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0148.png",
+   "bytes": 8132139,
+   "sha256": "d935491bfc79d2e707977528e597837d3ce5d9f3198baecdc561c8fee526a796",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0149.png",
+   "bytes": 8134206,
+   "sha256": "0846f2c146a2f6a858c59cefbe2d9110480454b7ac3c73b4fd15e6c7f5a3f392",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0150.png",
+   "bytes": 8136352,
+   "sha256": "efbc99a5d56af8628a9a9330fcfb7cf6fcee8293740bad0dc9512bf89338d423",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0151.png",
+   "bytes": 8137745,
+   "sha256": "f84b50d4eb8f9d0ce4f2bf2b73d7c37b807104a0c8ed0ef31e5bcea5fbd436bf",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0152.png",
+   "bytes": 8140502,
+   "sha256": "b57c0598d32561e42b8e81f52e0040e0f70f7b657b1ba977b1dedb3f221bc44b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0153.png",
+   "bytes": 8143689,
+   "sha256": "0fbd080a58949353b3f6670252b7ff49b9b71754b631d61fd94afa9318c7360b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0154.png",
+   "bytes": 8146138,
+   "sha256": "e616c4b52525c60893aa57f45b55ebdcf40fda0940cdf042e1e0d6a8cd49534b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0155.png",
+   "bytes": 8147747,
+   "sha256": "cfd4504dbbc94c499933cd5434ed2a42398ff051bc78e9357e0edaecd481f6cf",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0156.png",
+   "bytes": 8145707,
+   "sha256": "30b0b8a465428ffe497dc7e3f43f52221bd5e6aaad7835a450a2c0e67da863e5",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0157.png",
+   "bytes": 8150357,
+   "sha256": "0a195ef137f5fafbe6eb553162e8a8f943b7326401b5e7076e8f19b6926e00da",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0158.png",
+   "bytes": 8150625,
+   "sha256": "eab71d18ecba302c7b2b3a83c6d929c841d2f2ecde7789c58a345786e39433a1",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0159.png",
+   "bytes": 8150949,
+   "sha256": "74ed8e588583c344db0065b59f6e91b0ad7909513c5f9cb4f1b45d62e1b1cd4a",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0160.png",
+   "bytes": 8152079,
+   "sha256": "93afa0bd2375a4679e72dc83bf30353b860fbab5a8c7e954e4607f68d4750e88",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0161.png",
+   "bytes": 8153317,
+   "sha256": "0bf42530a1b986a37de05b9a7ea3d416a464cf946fb0e8e2a0ab8ffac996d3d9",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0162.png",
+   "bytes": 8156804,
+   "sha256": "8eaf290cd46a0152f132f2968af6d2d2f27401a92d28a3287d926aecca0942e2",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0163.png",
+   "bytes": 8158072,
+   "sha256": "430e78b0afd712f7561ee29186801305326bb932ef48689c51f25e1820d91860",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0164.png",
+   "bytes": 8158217,
+   "sha256": "860b314d2d1e50b6e62319cbb994545435ba3974783bf2e08d1d3113059013c4",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0165.png",
+   "bytes": 8163951,
+   "sha256": "b2c4cba8d1ea3367633c37a1ab1a79caf377b7473b3bb1e3754252b65d1f33ef",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0166.png",
+   "bytes": 8164769,
+   "sha256": "e1f50e2b216b4c15b3d9aaaa336131e3bb9301507c3132ce324440ffd29069bb",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0167.png",
+   "bytes": 8166924,
+   "sha256": "06858e9b6d020ef819074d805857569b32ed2c39ae3b7e55659fb951d88bbfea",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0168.png",
+   "bytes": 8170697,
+   "sha256": "21b3b057bf05256340285d8ba55c20c0fce76edcd3386a2613398bcd20fb526f",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0169.png",
+   "bytes": 8173132,
+   "sha256": "66750f22e86b5d3e617f38821445c3653be8d684b2cffc25d0dcbe889fd78f87",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0170.png",
+   "bytes": 8176554,
+   "sha256": "2d6e05161a53ec6723278c38078e5628298351fef2c7defc38e9710e2ede35d1",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0171.png",
+   "bytes": 8178331,
+   "sha256": "a1d148b99e10fc30b20ced477ca0dfc57b35bfc3718261af17b29b2a0fe674f6",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0172.png",
+   "bytes": 8182949,
+   "sha256": "2b9f00a22ad427d4c02d3d463e5c72068d5d85c4003d59f16c4e86d1ea7cde7b",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0173.png",
+   "bytes": 8188532,
+   "sha256": "4febf5b37ec3a47c0dbccd071692546af827747be72338e728a2eaab71dcca5a",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0174.png",
+   "bytes": 8192882,
+   "sha256": "1fe7474f02ac4757e2b6c95d8845df0c9499672bd3faa7cb82a41d7c5d0ea37d",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0175.png",
+   "bytes": 8196584,
+   "sha256": "f36604de3cfde701d856e5c4969db5e5ddefa48c35ac43f1584dd3bc4865f284",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0176.png",
+   "bytes": 8200707,
+   "sha256": "271635c83ecacbc048eea383937244ee2d24485bccd5c05dc327a100f78cc6d4",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0177.png",
+   "bytes": 8204025,
+   "sha256": "8c1e89abeb4de71195b5f92320c3b2e43f538aa7474ca97c325a0b2bfca2d9ce",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0178.png",
+   "bytes": 8206561,
+   "sha256": "5317f62ce9af7ff70bfd25f829adcd6709857a957fb046a33b5fe682247eff9c",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0179.png",
+   "bytes": 8211005,
+   "sha256": "e71a4f985ab46d81539e84841529886a2ff1eb04f07c381808f028665eae9688",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0180.png",
+   "bytes": 8213039,
+   "sha256": "8e824f7bab148488cfab32a4dd2c38c9c1e76ac4b09d9b6ca15310725f9bb321",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0181.png",
+   "bytes": 8216888,
+   "sha256": "afae96689365ab3e2140fb833a9b29f2691064bf1e31099be97ed2fab05c9aec",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0182.png",
+   "bytes": 8220793,
+   "sha256": "88d1c58bb817187cee3b8eee101fae2dfcbcc0b05cd87f8159dd0e61fac76776",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0183.png",
+   "bytes": 8224972,
+   "sha256": "7cf165ba8d4724e01e0e6ed14018522b87655198c0e77a747b02aed79ff1e950",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0184.png",
+   "bytes": 8228325,
+   "sha256": "1a2c87881d69bffc210d6771aba63fa7b794a626c6dad0c940ec6d11f8ab59d4",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0185.png",
+   "bytes": 8234823,
+   "sha256": "dcbf7fdc65c962c6c8700c84d2052eb5218ae4ba33d7e9864d2240e706c22d9e",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0186.png",
+   "bytes": 8236210,
+   "sha256": "05f83e0e2252ad7d7de4a37569ccfb46fad0ade78b5accc6f14d70138ecf5c22",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0187.png",
+   "bytes": 8241064,
+   "sha256": "1e9c9e27badc73f1935501ab87c0febb569928d67f86fb6b931f66cccd714b80",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0188.png",
+   "bytes": 8243258,
+   "sha256": "fd5a06d0766d619dbd73f177c644993c3a32d717b191db2b5641ed93e7e477f3",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0189.png",
+   "bytes": 8249395,
+   "sha256": "686b260afddc8f74e6dacdbdf20e59f2bcd203652dfcdec8888bc9fa92ffd41d",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0190.png",
+   "bytes": 8253997,
+   "sha256": "f1652a5f688d77316b40e7c48c85e988d0b8d67247d0ef22d7d2c43993002a53",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0191.png",
+   "bytes": 8258152,
+   "sha256": "206756b9972f0e2c1cf3673427606fc1be294172485336806d15d511c93cee5f",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0192.png",
+   "bytes": 8259517,
+   "sha256": "f728dc5199e4c2e167eea59e1e1103d55d5837042e1900c86ebecfc8b79a9aef",
+   "archive": "Strata_02_S02_0097-0192.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0193.png",
+   "bytes": 8262624,
+   "sha256": "43b98315546dd02fb8afdcf7ce0f6da27b278a25c5018480e1bf967e7983dbfa",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0194.png",
+   "bytes": 8267627,
+   "sha256": "edce0217c3c0010c4f4ca81bef699db6fd814d448120a0516660a5dd58920886",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0195.png",
+   "bytes": 8268961,
+   "sha256": "8312ff5af611b17c12750e3db6d0d256dc9b22462df96d88c59c3a0d93db836b",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0196.png",
+   "bytes": 8274627,
+   "sha256": "a8f1cc47c30db7ad594c96302445a137f980e9712f57f9dea2c1591935ee2172",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0197.png",
+   "bytes": 8277943,
+   "sha256": "c5294782f8be56135144708eeca4cc95492134b5d2af4344d17bfa9997a74d9f",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0198.png",
+   "bytes": 8280205,
+   "sha256": "d76f4c4bbf19a58b3172091c9710124f1360caa49a9aab4946a34216f5627578",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0199.png",
+   "bytes": 8285015,
+   "sha256": "fc5db734d90ebde775f0c13c6573978a4ef853d91943cacfeddbe0a02569cfa0",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0200.png",
+   "bytes": 8287274,
+   "sha256": "3fa85a36d423ce3d7c541a78fa5a56c2adb13f64a55786341f8d929b41220233",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0201.png",
+   "bytes": 8289793,
+   "sha256": "e6778b731a796d9b3b3a8a36e1ad2ac337d1794bac020c54e1c673daec7059ea",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0202.png",
+   "bytes": 8292423,
+   "sha256": "a2973923baa8724a65676666579afd468d882866ddf87248019189f36c3bc77d",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0203.png",
+   "bytes": 8296625,
+   "sha256": "2472ed0f75c19bd3cf8a30c4adff783788cf3964a030274d2e0650c9e021b280",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0204.png",
+   "bytes": 8294602,
+   "sha256": "95b6d15d11ea4b020e8bceef53f7536b543f9fe400e59310647533267040bba1",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0205.png",
+   "bytes": 8299662,
+   "sha256": "d9953141fa7fe82a28294a3ad35a8c833631aa4d7cb14da70d0c53b42a10ce72",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0206.png",
+   "bytes": 8301369,
+   "sha256": "f0258e1884a3e7d49c90777c2c9ea70f810e7d24f02cee22909c1f8f2612775c",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0207.png",
+   "bytes": 8303157,
+   "sha256": "8d40eb2aa4d179fe7877fbcedd3bddecb003e62ec307fc7fee1262f8a9a3e46b",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0208.png",
+   "bytes": 8303292,
+   "sha256": "fcac5fe7bf837562b7a4bd2f42bc3d2fdacc379a7b437f89068607b6179435cf",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0209.png",
+   "bytes": 8303333,
+   "sha256": "4b8505c2b3043848b0465a0b1baa442e299e85b2045fd879b8992f0b635d4771",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0210.png",
+   "bytes": 8300675,
+   "sha256": "de57eef714aabf3f0ad4fee5b23a4e03b354392a6b6d267c2a2b39809025cc90",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0211.png",
+   "bytes": 8302446,
+   "sha256": "2e77d86203403a67a17eba9ec72fa494acc406b1621c1c6a866a9b7cab559760",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0212.png",
+   "bytes": 8304309,
+   "sha256": "fb12e7e2fa44bc4fb79d60b1975251f7d4e8bab82fc1aeabe6c63f2e0aba44aa",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0213.png",
+   "bytes": 8304674,
+   "sha256": "4c99b1ca7e0e7910a1dd6d071540da18e7a309e1ae0ab3671b51ca0bb55c9ab8",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0214.png",
+   "bytes": 8303417,
+   "sha256": "5e46fd0ab381b26f7a8f6becd71a9c14a5f76cca44d60504aa7f62babb70fc49",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0215.png",
+   "bytes": 8303677,
+   "sha256": "5b9116a046182b1e14062aed7fb2fd1323af3fbe27e90cfc1974cee882e929c3",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0216.png",
+   "bytes": 8302744,
+   "sha256": "e83652dcf05b76b932e728e04ebb7af14f9eefd9a42adca76615caebfff25886",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0217.png",
+   "bytes": 8302320,
+   "sha256": "4fd41b0a04cfeab9025a4d4c8675e258cd7226b516d8b4fe8bb6032f0716906d",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0218.png",
+   "bytes": 8299974,
+   "sha256": "1b057aa7d3675d6b9f2fc8a3a4e55c1d09163ac54dd15e62affe60ecf785862e",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0219.png",
+   "bytes": 8301674,
+   "sha256": "20890996e6c79fc4e4d51140d8ee0ce3bec2f2ca65e9b44e6425c69c2961ab4e",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0220.png",
+   "bytes": 8304001,
+   "sha256": "f3423e17f5b9300b4e210d2735c904e0aff727ae995c291bb2c3c5942cb109e1",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0221.png",
+   "bytes": 8301335,
+   "sha256": "15d91d3ab700c96004bcff7c8fd3ad356763fdd2f01437b24803157c9d316f69",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0222.png",
+   "bytes": 8302910,
+   "sha256": "dab870b37265d405cc24524cefacab63c4520190d7beaa526d34fe2244d01cfe",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0223.png",
+   "bytes": 8300462,
+   "sha256": "0bf05c74d1f4d7376f7ab2fa43244a2c63cc2ce1c91bb186a0e148f9ad143361",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0224.png",
+   "bytes": 8298821,
+   "sha256": "32817180a3113c0a1005897658fd88a2f9a4fdc1fc828f1ac45409a9b27c21cb",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0225.png",
+   "bytes": 8301291,
+   "sha256": "89e3f7827db7b8804825c719f97c3232ceebcfe068068522dca74e84d26bc00d",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0226.png",
+   "bytes": 8301467,
+   "sha256": "bc2b50cdad98440e9a06ab088f3c92db34f86ac26571434f1ccb47203e223407",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0227.png",
+   "bytes": 8301130,
+   "sha256": "1ca0c49944f0621f1c4b634da80bd481a20f6e79e805015c23b186198945bb5e",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0228.png",
+   "bytes": 8298509,
+   "sha256": "672f8f97f58c4adae3695743273855eb252d5002e274dce5e6d52f8de681dc1c",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0229.png",
+   "bytes": 8297854,
+   "sha256": "b2dd4632b0ebcbee8b6738bf5adb858ccf718dfbdb814de1ca5c4f9f8055b800",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0230.png",
+   "bytes": 8297066,
+   "sha256": "195c5627424875d01495c5ed856b11987f328b96b35d8f4ae05349c2c0caac0f",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0231.png",
+   "bytes": 8297885,
+   "sha256": "ccc11d88745c4ce110728a9a560d0a6ddf44f35b6368165d95a4fc3f7415b5b6",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0232.png",
+   "bytes": 8295664,
+   "sha256": "8a6d3da7c989af020d0d9abecc35afb2af2bf61b6c9a2401e122124c5e104c76",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0233.png",
+   "bytes": 8295718,
+   "sha256": "cd118ce3cd2b4ee1040cfa693a5bd3234173b94766196ff00d7c16e44efa550f",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0234.png",
+   "bytes": 8293701,
+   "sha256": "e2c1ee666f203656c71423248d28076a19c6b5fc378371daf3251f0e56b5f5bf",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0235.png",
+   "bytes": 8293393,
+   "sha256": "dc466eed59b4cd820992409e34c4533f252b0e20b52d1fe6feab0c1dd6f9226f",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0236.png",
+   "bytes": 8291727,
+   "sha256": "d36d439b2390cd293be73bd1246eb475029e9ee428b0a9d27f6d10226da1cec2",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0237.png",
+   "bytes": 8290137,
+   "sha256": "494bc6bde19e65a220b0b93e97672c98d28f4543d678b94491d1b7f44ce0c86d",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0238.png",
+   "bytes": 8288604,
+   "sha256": "9272470c0057002343c1c69a7fc26c0830306511881968aabd57d4c5962b625c",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0239.png",
+   "bytes": 8285418,
+   "sha256": "92bb93f327e30e90fa911100963878abfd2f1d312c517bf2b78d658a479cf75a",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0240.png",
+   "bytes": 8283678,
+   "sha256": "cde8421295c7afe577f5d109652d7aeaeca6b3a4d30eab3595c612305d45ff55",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0241.png",
+   "bytes": 8280500,
+   "sha256": "f4a1c62c9f4798269e7a49371c10d42a5dd6357176df5ba187cd3913318ab438",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0242.png",
+   "bytes": 8276297,
+   "sha256": "1110c4344cea7d5dfefddde406d1a7e241d1eff40e9cc6a6ddb451d8e094d9d6",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0243.png",
+   "bytes": 8272616,
+   "sha256": "284a0e3dd3cf82fb1707a48f0cb781f928ddaf8ab9cdbcaa95fee66b82ae05b9",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0244.png",
+   "bytes": 8273923,
+   "sha256": "799671b29abbe6042637669a995b265a3ef8634be952c6074fa761983c453c17",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0245.png",
+   "bytes": 8268547,
+   "sha256": "e31ac57976db51dc82297cdacc164b935db012d17aeb6c276eea52f8f54ee14e",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0246.png",
+   "bytes": 8269351,
+   "sha256": "44d401defff0b2f26cab40a9cd4a8cf602d38c7852b1ae8c07cb143229348844",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0247.png",
+   "bytes": 8267318,
+   "sha256": "aba3a59a2be380cd8be0ea826ae5b2048bbb785e9109ac26888c2396ad808e30",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0248.png",
+   "bytes": 8261477,
+   "sha256": "0570bf4f0b20fed866a0609672863779f23273ab29964a96110b9b8cfc875281",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0249.png",
+   "bytes": 8261206,
+   "sha256": "1e269a868b45fe0c82a580821e42ca17029f28070226b3023aec237eb02ad465",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0250.png",
+   "bytes": 8257102,
+   "sha256": "49aff6de75074ae23f0de7f7edf13c6417c300aa1eb76fd5aef7b3f48aa0c603",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0251.png",
+   "bytes": 8254032,
+   "sha256": "43f30941d5861773736feea3c43077b9b566e4385cde7c4c73eba617d342120c",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0252.png",
+   "bytes": 8252934,
+   "sha256": "ce3f3e55d0a0abec18f3530a4342962acd183ba30bec567668a3a62ffb174de5",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0253.png",
+   "bytes": 8252177,
+   "sha256": "1fdf5b92aa8f1ce198e86f189f9165c72be5f101a74688f782e9a8293a1721db",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0254.png",
+   "bytes": 8248682,
+   "sha256": "781174b5a557e72076d71e3c7521ff3a7aa46872b2687cd473c9dd9449099a6f",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0255.png",
+   "bytes": 8245093,
+   "sha256": "f757826daf01ed8fce1f7eb76acfc624467522f6da3dbee583faa113dbc6c2ab",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0256.png",
+   "bytes": 8239785,
+   "sha256": "c1a80f4d9760ee64dd869cf63a7d4f79231491dc3f6c60fdd0f7f74dca52bc0b",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0257.png",
+   "bytes": 8240265,
+   "sha256": "a9b87a8a114532280af5c169a76e24db618de6f814c2d144cdc1c39320abe070",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0258.png",
+   "bytes": 8235685,
+   "sha256": "45e3abd35379b75d63811ab30ad79abde3678d7f83c97c3c5c59b89da573afe7",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0259.png",
+   "bytes": 8233412,
+   "sha256": "2805566db9769a1820a8db3ed2e9b025fcb1044230f99c5d942bae3a9973b1fa",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0260.png",
+   "bytes": 8233759,
+   "sha256": "0bb7f1d3feb8a285f874958eefa9e292806575a87d471c7f758ad2ba976e54db",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0261.png",
+   "bytes": 8230477,
+   "sha256": "abb2cd7bc18cbdefa06a351297dabe8647f21a900032681c63e39ac96ad3614b",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0262.png",
+   "bytes": 8227384,
+   "sha256": "7661385f59e5f5daad42f7cb0d08e997d59e6bb5921c765822d4cbb7a5459e8b",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0263.png",
+   "bytes": 8223985,
+   "sha256": "6ef6758a0b17270ccf703c6b3adf4248a5ddec74679744e4ebde2bcba45d545a",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0264.png",
+   "bytes": 8223625,
+   "sha256": "972ccf1232a4954a7c23689bf2e37fa84b426f26b42c3c5bcce35863fd70aaea",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0265.png",
+   "bytes": 8220794,
+   "sha256": "4f869cdfe2df0680f26f9e122e8dc494dbca5c32868fc7e5e3aad1f7447b4201",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0266.png",
+   "bytes": 8217858,
+   "sha256": "7933c35eb6135629d253f4c79b28e32e1ffbdb397891ad8394c34b2293808e0e",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0267.png",
+   "bytes": 8221581,
+   "sha256": "4fa4ec93aff3d3a8cba8cede2c402a418a2c60392a0ff0464df208cad62e84d8",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0268.png",
+   "bytes": 8217593,
+   "sha256": "0f27915870fbcc8418a2fdb609af739975d3da99eda48ba4768becda16bf8091",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0269.png",
+   "bytes": 8216881,
+   "sha256": "d439250c051676f9270046eeeaa6f0cf377b0da0fab51642ab89872ddce5a144",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0270.png",
+   "bytes": 8215477,
+   "sha256": "9a55e698134be400416521cd3cc00fcce45c06cdb44aeac663a45a9285ad1582",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0271.png",
+   "bytes": 8212801,
+   "sha256": "60be7e837fc85b3fb9b854fadded52d41d92c4df2d3326951890debda7b1e6cd",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0272.png",
+   "bytes": 8208550,
+   "sha256": "0f5f3f22d418afaae1c1a79f18120a9c07f0838629de480da586e882fe92e041",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0273.png",
+   "bytes": 8212461,
+   "sha256": "2ec793e7273d76d2d7e2728af080e5e6a47da4bdb7f74d451b75f043f78d55d7",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0274.png",
+   "bytes": 8211682,
+   "sha256": "b7700fbfca0a457882fab48dbebaa8d3b89a716728ce3786a56142eb0e76ca5f",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0275.png",
+   "bytes": 8213151,
+   "sha256": "472fe6f295d80a7b1333e430a66d4e5910bb5825d7a6602c2861985a80c69ea5",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0276.png",
+   "bytes": 8213228,
+   "sha256": "9ebb4f6a3a7e78f57c2e10641028585384f2727c81375d2210c42eaf3922bb6b",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0277.png",
+   "bytes": 8214445,
+   "sha256": "504f2efbbe8fb4bf9e55f6b5633a4261a21055b3e912a87cd6b04b7b9ccc786f",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0278.png",
+   "bytes": 8208928,
+   "sha256": "ac5e73e48947bc95473be3db62d986e5227d2d09eed2f75b1e39ab995d701d9a",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0279.png",
+   "bytes": 8213735,
+   "sha256": "ca09886240d696ed2f6a6004877b97879e20ed892ebbfbb9b32af44b03b73048",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0280.png",
+   "bytes": 8209532,
+   "sha256": "5182b56d8628806bfdd863f91ee689fe45c459a6b6e7ab9de53821bd05eaa7c9",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0281.png",
+   "bytes": 8211329,
+   "sha256": "8a700eed282f8195fa82632f46bf4e312da63dec27453d0842dfee41379e71e9",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0282.png",
+   "bytes": 8208595,
+   "sha256": "e08b296354317d082c611742c3a7f2d5f36e8172eacbe0d8f8419c5860550578",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0283.png",
+   "bytes": 8207431,
+   "sha256": "872d8e70b8d8f06560c3d349dd940a595d36b8c111afe6dbca5a4b4d094551b6",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0284.png",
+   "bytes": 8208888,
+   "sha256": "7878ba6a05c2e4d5ef52032b421a7e1a2c50ee8bd6965d613f83039dc1063744",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0285.png",
+   "bytes": 8212691,
+   "sha256": "9de20556f53cedb7e5dd66733690dd047a52aac677383ca23e65553f6ad43aa9",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0286.png",
+   "bytes": 8209587,
+   "sha256": "1ab6432d084b7a1d164bbf970010dda6259c52b4e19191a7fb2d43d012952d9c",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0287.png",
+   "bytes": 8214900,
+   "sha256": "f713dc0bde7da3d770393d0efa81031065aee5794b087f7973c48e54cb29e234",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0288.png",
+   "bytes": 8215462,
+   "sha256": "5881857f1ea141b994fdab8fb68532b284ed41dd9aed828cff489ac29b8842ab",
+   "archive": "Strata_03_S02_0193-0288.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0289.png",
+   "bytes": 8217183,
+   "sha256": "ca2d91bf585ef384efd16144360f7684c4f9725a66e1d394891ddaafe8f530c2",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0290.png",
+   "bytes": 8218775,
+   "sha256": "e9c90d3ee71bc20d74aac6443d32bdfbe34c5329189c3b38e61470969533dc47",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0291.png",
+   "bytes": 8220291,
+   "sha256": "3d9255ab4e9828753331c893301747e1fbd917d5d3e19ded5f5ff16de45bbdd1",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0292.png",
+   "bytes": 8217415,
+   "sha256": "d83c946ea21387537d1a6668f7f889025f534e698f5c278bcb64283f51addf67",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0293.png",
+   "bytes": 8213814,
+   "sha256": "41bdae87c3c7a7d3bb84cf46681493d7afd33d30c5a1eea9004ab26723b63ad3",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0294.png",
+   "bytes": 8214921,
+   "sha256": "e2d4d4da826f3dde7d826df09cda6e627737e0f18a3b93c9eb39e8dec7a64543",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0295.png",
+   "bytes": 8213654,
+   "sha256": "c5fb1ca8aa0ecacd372182176ae94269f236593c5eba7420a1003b22188036ba",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0296.png",
+   "bytes": 8214117,
+   "sha256": "18c0dc18fa90750c9a0fc4988cb950a15ad1b81e72589795eac6cb5b682bb949",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0297.png",
+   "bytes": 8214217,
+   "sha256": "7d9658d7951676a43d7089d62bd07323cc873e6476ac064ea2e4336f70cc6d3a",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0298.png",
+   "bytes": 8211123,
+   "sha256": "b798da5c7929a3eec9ee0698cd57d5dca2946864c1400abeb56ffcf528c81146",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0299.png",
+   "bytes": 8219089,
+   "sha256": "f2488a7051ae033a826850a9511621b5e8513f2dd8f88efcfe6ae2a08448e5ec",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0300.png",
+   "bytes": 8217288,
+   "sha256": "ecfd83051b613154e3a08ba13fcb08b5ab6636053a69255fb89b5e5287e334f2",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0301.png",
+   "bytes": 8217121,
+   "sha256": "25309be957689bd47b59eb2b2e13b3f17004020cd2a84dc76a61a27d8472ff2b",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0302.png",
+   "bytes": 8217366,
+   "sha256": "e158f37b13f3c319793a83d45d8423292dd94dda8910edca14431eedf8b6e9a7",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0303.png",
+   "bytes": 8212113,
+   "sha256": "b3a95d9583268fbcc8fd4562d14dc9759a2c0242a00755007b18f994e5138d1c",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0304.png",
+   "bytes": 8210162,
+   "sha256": "95f5153c003aae92289ebb0b3051c824d702c7e25a8ecb18a9b807e40ec42e66",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0305.png",
+   "bytes": 8209469,
+   "sha256": "cf17a85b63b7327aafa92a178c5aa0511ac5a18adcb2e50eef50e03c74652035",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0306.png",
+   "bytes": 8193420,
+   "sha256": "74ed39011e70c300d3a6bb8863ffb513e82c4fb5252b85f22154fb16d5d3f4c4",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0307.png",
+   "bytes": 8173912,
+   "sha256": "0562af364ca9d0c4dea61e709d90659e5a0b4342b08c80f01a5a79d0a33a02b5",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0308.png",
+   "bytes": 8154972,
+   "sha256": "0c5e06f75a0c1ca57a65ad4ba3c07cf7a0be835aec4b120c20c583a2bb24ca74",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0309.png",
+   "bytes": 8134340,
+   "sha256": "7c454a311b322ce6ac41d00a02fe38a25503ca50a8d272042b7566caf915bee7",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0310.png",
+   "bytes": 8115013,
+   "sha256": "a63926fc4aa9c0c113019633a479b287bd503c4a26c58bc2e1588aa80ee100ac",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0311.png",
+   "bytes": 8099164,
+   "sha256": "a5e163d02742a61fc1161ec34da06dc8c944f6a4943fda1ef89ada07dd5449a0",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0312.png",
+   "bytes": 8085095,
+   "sha256": "7f5fb9fa3bb20000efb511ac705136760f4f8425f705017b32dd9fda78e0d913",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0313.png",
+   "bytes": 8084151,
+   "sha256": "9a17dbdfb6ea974eb4e10d8a8a72181b3e1b7d2e63d685b6056b7ee63ec0403b",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0314.png",
+   "bytes": 8091377,
+   "sha256": "0472f47116ea809960383ec891c8226823d23f49b1d67652e51fee9c1dd9879e",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0315.png",
+   "bytes": 8097386,
+   "sha256": "a4a62424dad2b383b3bf19c8948d4a9eaf46a0c72d860cea9567f5ddc85fefa3",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0316.png",
+   "bytes": 8111959,
+   "sha256": "6964a3aee5e7715d59204337539437c6b67a763469f638bd99497da0c3587f3c",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0317.png",
+   "bytes": 8128915,
+   "sha256": "11454f2f3b2766e11f103193559d4d542355385669c3f4983bb2d55c17e6c5ee",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0318.png",
+   "bytes": 8150326,
+   "sha256": "4d61b608a70f1a43c2f5c363460c7caacc2b6c8796d8717c44d194e50b916efc",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0319.png",
+   "bytes": 8174109,
+   "sha256": "bd4a1643ff984efa0e5d1bc2c646d70219ab3ac93e429e34b50840422147535a",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0320.png",
+   "bytes": 8174148,
+   "sha256": "a9654f16d591a2c75a9b52129071c9a4ce944a8841884d15ced260f6af07e0c7",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0321.png",
+   "bytes": 8151913,
+   "sha256": "eafea6bb74ee48d4419d028287d751abda5ad95dd04c2fb94bce18cdfe206756",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0322.png",
+   "bytes": 8127843,
+   "sha256": "cf3d13f0fc16f81945ca9ef50cd240e19b8209aa96324172f058b18055923158",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0323.png",
+   "bytes": 8111207,
+   "sha256": "ad41e71148d92c941bcf7b29ed0d58b6209960413b056a7f1b411281de97510c",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0324.png",
+   "bytes": 8104511,
+   "sha256": "d48bd559702feaa47491ae2ea8ae3499609a94be59751d996183aa75399f1d8a",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0325.png",
+   "bytes": 8117842,
+   "sha256": "cd2ddde1e96d2792299d9063dca927415b02d0e6126e5d2ee5031876e4fe8ef9",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0326.png",
+   "bytes": 8144128,
+   "sha256": "aefa8667ae311160dc32bd4658f4aed77d0ce38743d1cfb8194a559208274d22",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0327.png",
+   "bytes": 8190354,
+   "sha256": "090408f862e83b78a5cd6c4cf715a13c314094eb3e223b0466a096a0ec2b9010",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0328.png",
+   "bytes": 8230749,
+   "sha256": "e9861a3658b4acd429bf925e505f4d35198379ba764dc60f87bd5ed931af1ff4",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0329.png",
+   "bytes": 8280627,
+   "sha256": "fe4008c9fffd0090144a83d2ad1bdd6cd7ec09fab0ba1df4ee67b20cd32ee3b7",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0330.png",
+   "bytes": 8318548,
+   "sha256": "18fffd85d4912271f092d55fead91eb77b4126cab28c95eada6eb25984720140",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0331.png",
+   "bytes": 8322808,
+   "sha256": "843c77bef92d20ad7bc8dcb1ae788eb5a002390cff9d48c000c48f2d50a4914b",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0332.png",
+   "bytes": 8312471,
+   "sha256": "cbca94e1968af397af1d9d3d190ee94b9a9e63f202f5d111e499ff882a99f175",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0333.png",
+   "bytes": 8294894,
+   "sha256": "cc9194935f68f986784f21265d4f7fcee70cabc799e997c088c4164f379a238f",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0334.png",
+   "bytes": 8273368,
+   "sha256": "2703b846711fce77b13742fb857f67fa133e1b6e84d4326c5dd6e14e7f53c05e",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0335.png",
+   "bytes": 8232901,
+   "sha256": "cdb82646bcfad7be4928c4c91070ac520b17673955d4d98a622a37b872fa472c",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0336.png",
+   "bytes": 8187684,
+   "sha256": "3d9df728940885c836d2d607f525cf35d146fd6b18dbacf4c8275587c5252cbb",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0337.png",
+   "bytes": 8121483,
+   "sha256": "8e2a41dae6893b9410ff4d488c52c7a4fe5bd1da22caaab816151356a53ef97c",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0338.png",
+   "bytes": 8054554,
+   "sha256": "12ba4714351c5d6c68709aec19dc02fc868cdb96feabf04566de3e7b4ce51add",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0339.png",
+   "bytes": 8015038,
+   "sha256": "27b5d42ea0119beddc8ab82f2a3cad34fdda30c7993dbba6265dc438ff0dd400",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0340.png",
+   "bytes": 8022870,
+   "sha256": "25ce4cbefbe5ebaa051f46dc5dc02f1e1f59fbfd1bf9e9bf82015a462e1403d4",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0341.png",
+   "bytes": 8051145,
+   "sha256": "53ceec347e47a50ce82a94a6d235260fc687f5642d9e189e87b92aa80a6c3389",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0342.png",
+   "bytes": 8084505,
+   "sha256": "e39df571cec30281d947d08bd97bac75bd5002eea4b4b2e6ce0ec395e586b02f",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0343.png",
+   "bytes": 8102935,
+   "sha256": "79c6242e93c8f23c0e6c00e5f79f0d2de728cce3db3b17188e715f48b2f1baa5",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0344.png",
+   "bytes": 8088901,
+   "sha256": "eb4f9d457f507c5933abb6733a53f6e9f53e703eb9fc05a48bba868592c2f823",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0345.png",
+   "bytes": 8077506,
+   "sha256": "9f292e830c5a9654ceb1def745d45ebb7d93264e414f5e9f1759686352b80366",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0346.png",
+   "bytes": 8012069,
+   "sha256": "ff5389b186a86039737cc79b5f5ae694df24e11e3713ec9f793f08c5ccf45233",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0347.png",
+   "bytes": 7958119,
+   "sha256": "287939dd6c23e5d30312cae0c88c71ec7784f59b2a6f5a74c82e3ca46f9a3795",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0348.png",
+   "bytes": 7959821,
+   "sha256": "f4f6bbde6137011dd1d182ea46c1e8c72f59b00e58a7b3e0dba77e39c6443ee5",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0349.png",
+   "bytes": 7972109,
+   "sha256": "7f6829b57d3be28fd289fd27ab6b7484746b01bd69cd0444f05f8c579380a2f1",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0350.png",
+   "bytes": 7988917,
+   "sha256": "736eb724abdf059b6bff9afd1c7cfaa7dd2ec399641a31ba00232cb1dfbc5cc7",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0351.png",
+   "bytes": 7993192,
+   "sha256": "3eb3a604f9002a8512268684d9bd08af754b330687a6cc7443f725408fa4aec9",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0352.png",
+   "bytes": 7999398,
+   "sha256": "43094bcb0c5c339083f312610c26e61616cb0d89d07ba72455b5256d3ebfd9cb",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0353.png",
+   "bytes": 8000589,
+   "sha256": "d57f95584d47be6c45beed3615e9ee1323dd5e1274b81e710de2c020449f4131",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0354.png",
+   "bytes": 8000097,
+   "sha256": "1ae58733ec73f25400d2b0d70ce0b69bca2339602c6eedfe691df1f45e890341",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0355.png",
+   "bytes": 8001317,
+   "sha256": "71a022180247919cbe69b89ee615855aa942a441f24d96ffae91190fefa80b09",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0356.png",
+   "bytes": 8000708,
+   "sha256": "e2d7ff1925d992ecd19dc218e6df9b75a0e6b7dfbaacf7c96116f0bf6afb5444",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0357.png",
+   "bytes": 7995962,
+   "sha256": "74544c4d5f5298b4babf8ea25c103d2db4aaa81cc8a2b6cbc4c35d503777aa01",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0358.png",
+   "bytes": 7983622,
+   "sha256": "f73f627a521d0702ff116a5cbe768f47aca434746e0abb822ebcecb054f97bab",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0359.png",
+   "bytes": 7973581,
+   "sha256": "f2a90d34a60e03972891475f06b6e505269551cb9773fd508ab7ea7fcadeeb87",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0360.png",
+   "bytes": 8080094,
+   "sha256": "f1579d2a451d3d0dbec3be56cc65760ec61e79a2864117f4dd1cdd7617c512ab",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0361.png",
+   "bytes": 8187453,
+   "sha256": "8fc71c79abfbb2098de37c7dcc1aadb357906db5bccf6d280fd77f2a32100a2c",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0362.png",
+   "bytes": 8218319,
+   "sha256": "3539e3f54e1c9a1207cdab0d10d88914342190f14d4e57e8d0783dde6159ad73",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0363.png",
+   "bytes": 8194442,
+   "sha256": "cf680c0fc1c2afb8312df3e13bc580ec64b829de5f3fe1f86fd02f5e77650f7e",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0364.png",
+   "bytes": 8162002,
+   "sha256": "3cd1a884e48345fcb0f1c1675eed45ab5bf1237cc522a4b7fb153c51cf5739bb",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0365.png",
+   "bytes": 8306858,
+   "sha256": "75904e04f96ebf6d9860b8a3f453119652abe1cf0efa55ea07ec135db0011228",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0366.png",
+   "bytes": 8507072,
+   "sha256": "7a6563a7d7e78c813cca8d76c3b2ab1fc7c78b42827d90dfee141a74163db99c",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0367.png",
+   "bytes": 8693054,
+   "sha256": "8f837dba8c4704230b7aabe6020380fe7bb1509c99ab9100f9ac403c6cf3bd4b",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0368.png",
+   "bytes": 8566638,
+   "sha256": "aebd121944cc91a0130cca5733280b88015a15b44cc847b5626e8dc764789acc",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0369.png",
+   "bytes": 8463408,
+   "sha256": "99837fea6a9242c5fb2cc876762f13625256d54ccf2c89dbe10f7b162c1dec90",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0370.png",
+   "bytes": 8469896,
+   "sha256": "08c58cb4f4dcf40eed9ec09f9e67de2cfca2c4d27e248bb9b4d55305d8c3720e",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0371.png",
+   "bytes": 8439876,
+   "sha256": "6e7c9c41ba3ec2b5850912c0cf44260c6c0d08f2a11f472b8d2d62fb87ce6e69",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0372.png",
+   "bytes": 8396417,
+   "sha256": "639644e17226e7a021502ee65964f64ce025946782d9de3b8ec46b354219afa4",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0373.png",
+   "bytes": 8354787,
+   "sha256": "c0755dab3a86f81556b6ae40831b9d05c0ff6de98b37a0308bf005ada3671fab",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0374.png",
+   "bytes": 8312221,
+   "sha256": "be4a292b3d313c8013787bfea66965a015534cd145a468e9b2eb78116e9fabfb",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0375.png",
+   "bytes": 8341613,
+   "sha256": "a80b73943c35401b1cf30cf5f112e28aaa3a77b8f0bf4d68c5ed7f46a94fae1a",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0376.png",
+   "bytes": 8375108,
+   "sha256": "4f3f81feb023c071872f3e5b353753247245884c314b97f1fbc9045ba3fc0797",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0377.png",
+   "bytes": 8375494,
+   "sha256": "31548af6c28ed62adfeab7d0832724b2933ab7c20551a9bf439141ee2592e9c0",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0378.png",
+   "bytes": 8364997,
+   "sha256": "d5787d05ca929547a22ed11df8b5d2cedd48cd9f8d5baca41065494c1089ca9e",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0379.png",
+   "bytes": 8356024,
+   "sha256": "65e68396d860edfaac411ffccad666c2efddf8602f5ad4d949fcf6e44fc11052",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0380.png",
+   "bytes": 8336978,
+   "sha256": "c1393478efcd40acd5a09c7da4a6fb03089c96d77e85c62fb0a6fb74efb05e6f",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0381.png",
+   "bytes": 8308650,
+   "sha256": "cff5fe2d73a0b9996667d5adc20c094d88dcc8770a84c9581f7c818954076d58",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0382.png",
+   "bytes": 8272620,
+   "sha256": "774129813cbddeabb087fc18ba4554941651e609909ee812163c57f024196dd8",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0383.png",
+   "bytes": 8223732,
+   "sha256": "c8e7b4e13c7f53f41337104c0c53c5af04b02f345f3fa3e74723ca77a0206a2e",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S02/S02_0384.png",
+   "bytes": 8166540,
+   "sha256": "774640f606fcb37da9dc8abc56b63732f2f7ac253ea050ab1feeb6cbb2f461d8",
+   "archive": "Strata_04_S02_0289-0384.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0385.png",
+   "bytes": 7936354,
+   "sha256": "d225c81dd104987b03e157ae5503a2edd6cafc71c1b1a4bd1db3537dc02f1fdb",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0386.png",
+   "bytes": 7942312,
+   "sha256": "36a8ac99f596418c3cdb1f8afef529732b68a413d9eade773ccbf2ffa2372f8d",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0387.png",
+   "bytes": 7951908,
+   "sha256": "5107f285bd0205a8a9ed5d64b371134e5e09ffcd78a4c0a539d9bd649f7d2fa5",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0388.png",
+   "bytes": 7959943,
+   "sha256": "dbf21916e9af68852306fdbf27e1a0933f498f2d2f6083e2014cb4df8f3d1232",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0389.png",
+   "bytes": 7969943,
+   "sha256": "43a3aa763c5856a5866ce88f03972a085fa532474d1ae1a0c36aeb74c652e9ae",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0390.png",
+   "bytes": 7976968,
+   "sha256": "621d922827b3405a52a1ce05d14e0a04e898e008912ee3c098735c1302ddd3c3",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0391.png",
+   "bytes": 7987252,
+   "sha256": "6b942b44bdbda0fef1aa2ded8527986935038cd8ef12f3bfbdd1e8f5ca8770fa",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0392.png",
+   "bytes": 7992827,
+   "sha256": "a2295c4e393d98544557a94334a12a1f94b25f733e0dd15214d3311a529c9bdd",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0393.png",
+   "bytes": 7999399,
+   "sha256": "bd570f01af6e7e092f99a6669e310fd165a0e509810ed47d20dd9483a50127e1",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0394.png",
+   "bytes": 8006516,
+   "sha256": "9098079d0955266b4a0718a5e7ca61b8e6d2b21375da92a46e431d261d7cfab6",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0395.png",
+   "bytes": 8012147,
+   "sha256": "279f1be28dc4a50b50f18c73c454d06112dfe54e4b99fb222675ddc657d36149",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0396.png",
+   "bytes": 8020568,
+   "sha256": "2502a73ff9c9279bcf4ec6b434ea1c0b75d0c4007f4821faea4b24a25da23ebc",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0397.png",
+   "bytes": 8027202,
+   "sha256": "63baa49e7ee7531481ec15c9ccb3d50133d82d32502b49054084f9c44bf7a533",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0398.png",
+   "bytes": 8038707,
+   "sha256": "37c3e62ba88b9d6367f7014c9fa72e59f80a0079b2305032513894cb8b01157b",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0399.png",
+   "bytes": 8044297,
+   "sha256": "d1dda5e1cda00e3c8f4af81acca6710b404dbb99ec972aea38a74465ff61ae71",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0400.png",
+   "bytes": 8051848,
+   "sha256": "c8c34cf8c91775426c662d34c0362a22138a16308509a349eb90f166cc219244",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0401.png",
+   "bytes": 8061552,
+   "sha256": "d5b4a28cf55d7d1bdf434e274e74069dabf7762f928472d8b4e3a502146b8d3a",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0402.png",
+   "bytes": 8070368,
+   "sha256": "99d138e89321fde20040dfe8f0bae076d5712954702ab80abe5d1d41ef3aff1c",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0403.png",
+   "bytes": 8075905,
+   "sha256": "cb413d7e1316a469e324758f9000cd805eaf8cfe8d9ee06b08929a8aee71a62f",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0404.png",
+   "bytes": 8089254,
+   "sha256": "ae7121f8229ffde41831181c3078f3f6352e20ab71b2084c4ad82a4980f434d3",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0405.png",
+   "bytes": 8093325,
+   "sha256": "ac2a5f2d73e9cd128069a2874b79e904a9b5ce749acb12839d62ab8fe974c4b6",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0406.png",
+   "bytes": 8104880,
+   "sha256": "31d06d085f40ca0f5607ebe0a7c434b35850ba723f88b08579788b44f9f9be22",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0407.png",
+   "bytes": 8113510,
+   "sha256": "c6949917715413847d7359405110f2a7b76476c57594cb7054983a51c67bf9e9",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0408.png",
+   "bytes": 8121305,
+   "sha256": "548dce19b43d8262f62428cd58fb82332e8cd31568fab0779d02b714d82d8f4f",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0409.png",
+   "bytes": 8129342,
+   "sha256": "18021f5aef3b8b532b233904e0a0ee03df5f80fc541a98319486f68c0d2b3f58",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0410.png",
+   "bytes": 8135510,
+   "sha256": "4c4f4929bbe389e87dc15ea771c3157cd8becc51049d29d3ebbe05d290848d70",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0411.png",
+   "bytes": 8142944,
+   "sha256": "de381036b990f1db75f17929882563d19e3bc87be4a370271d57f58592ec6a10",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0412.png",
+   "bytes": 8152197,
+   "sha256": "a4d5c19db50489ab338c6abdf6bfa3f5de72cc28b0663178ac72d10fe9225073",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0413.png",
+   "bytes": 8157887,
+   "sha256": "dbe68fdca9414a3a6f017a2a305b89b34eab97af1a00bb9ba78a601e7f3c9d8f",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0414.png",
+   "bytes": 8164063,
+   "sha256": "c3591cb0ffd8774792912538fa9c2197e7468b1ddfdd8ef92801d4f3da279f33",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0415.png",
+   "bytes": 8174105,
+   "sha256": "f65c2cd4a42b0e1143c194d17fac0f161351a33147fb72164f1cdf92cc81cb13",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0416.png",
+   "bytes": 8180421,
+   "sha256": "b95160ffdc06513d430aa82a5941b66b3b6cbc7bfb62a91779d69993eba0c7b9",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0417.png",
+   "bytes": 8184339,
+   "sha256": "86c167a886d817ee55cb1b0087a2005dfaf9789cd9f115838891e4ccea8d80ff",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0418.png",
+   "bytes": 8192782,
+   "sha256": "e6411277027b4aede6032301211d4c3c1d500fac94e607161ae927e18b2129c6",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0419.png",
+   "bytes": 8200964,
+   "sha256": "52e69e2a65f4aba7d6a97ecba9ff95cde78e49601652fc1d6af59d7544dacb49",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0420.png",
+   "bytes": 8210854,
+   "sha256": "0c5955647d1f04ebe6bcce26d8b7a5d98e9b18b9aae86831748935aca6f8c694",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0421.png",
+   "bytes": 8217497,
+   "sha256": "71c3b22dc41c00af0307b4a36c2297c097e1470dfc778540e1f17ff5e4ad2271",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0422.png",
+   "bytes": 8220739,
+   "sha256": "e2907daa9b0bb48eeacff61e0f2c5c6c447d57dc6854558d31395e01d9443397",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0423.png",
+   "bytes": 8224458,
+   "sha256": "11603cee981e5b89a4dd5f763ed468eeef81a864c9ef3bdf3ce87328a5bf3164",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0424.png",
+   "bytes": 8235851,
+   "sha256": "ac0a54ae1d0530bb550720755c9a2926eaa2ee0a1a362449a3c7a68cc53f4c16",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0425.png",
+   "bytes": 8241975,
+   "sha256": "58aeb0c3b3c7e36e665689c6fe68f0d0482f15c9d03cfc9d313ac9894d462d3c",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0426.png",
+   "bytes": 8250326,
+   "sha256": "6259fd7dbe5d3f01531778be35aef999014aa15ee0946f821732299e35bc9734",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0427.png",
+   "bytes": 8253141,
+   "sha256": "fb88a33a16b42194e71a9a7dbb3460ca6b2c3637d234c5a52d7e22e3739eb5be",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0428.png",
+   "bytes": 8260439,
+   "sha256": "c7626113babfe52570d97bddb86d10dc5b7b0e76042a5328d37c7bd81cbcbd58",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0429.png",
+   "bytes": 8267601,
+   "sha256": "4e672ca78e33f2a2c78e23b54096d31dad3235db3b5f370f3c989d86d9c348a8",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0430.png",
+   "bytes": 8275506,
+   "sha256": "4e849540afc3b8771defcd4a96f7ea5673611f0eee1cb8d0d0f40b9520f9f791",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0431.png",
+   "bytes": 8278022,
+   "sha256": "6f03f17216f5466437fc5255133e43c6493dc81cc1e8c70a6d329799a01ed38a",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0432.png",
+   "bytes": 8285148,
+   "sha256": "620b7099a10db9e4888ed0cb009d5ae03ecb4aa93fd223289bdb4a50eb1fbabb",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0433.png",
+   "bytes": 8295439,
+   "sha256": "61714de8c9de139681a1b3a2f9d54f2aefdb9da51968c2aa875c49c8cf569585",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0434.png",
+   "bytes": 8299257,
+   "sha256": "cf3a01eb3566ac841730db68f06ea254602492a29952f98fbd6a2a5547fbdd33",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0435.png",
+   "bytes": 8305006,
+   "sha256": "35b06232cad6304f2f2fbe601061d1fcd24c03a87653c631f3569ef5d0d1a352",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0436.png",
+   "bytes": 8309963,
+   "sha256": "981580773fe36ee58e2ba2f7c992010d8b775db3fac0ccf08888d0da1888a12b",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0437.png",
+   "bytes": 8313974,
+   "sha256": "0aebd7c2c20380e86492b877732599ba2d89c2ba8048e0011eac9b6003c1e3a3",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0438.png",
+   "bytes": 8320742,
+   "sha256": "04fdb722fbc69a6322ebfdd122e7ffc8ccc690e48ab436df9058aab3323244cb",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0439.png",
+   "bytes": 8324962,
+   "sha256": "e9d92317791c531eb6a365cfee8d94aef042501da5dba858f29a647e99bc0777",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0440.png",
+   "bytes": 8329861,
+   "sha256": "6822c695fcd7ab7fe9579459728dcffcbf37920c33b598417b2a38f8bd7a6590",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0441.png",
+   "bytes": 8333511,
+   "sha256": "c549a99ea77b845e1ded914e734b826e6b8b6fa0dbecf0b95721a51d31863e04",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0442.png",
+   "bytes": 8341306,
+   "sha256": "dcbab9b082f03b2dee07878ef2d2ed8cbe7d76f6770969393e6cf8187cd31ae1",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0443.png",
+   "bytes": 8347508,
+   "sha256": "70ce2ef7d168f76c994910136ad07f93e33bc8cbcadc10d5f1708d484c2ac12b",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0444.png",
+   "bytes": 8352023,
+   "sha256": "72d558bcaba88f5a67f8db4a0bac96d80eb40b7747e92f2aff6ad477dc97b394",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0445.png",
+   "bytes": 8356026,
+   "sha256": "8d8d46eb96a1b39c2e301779440a0a558f41975aa9b38ae90097fbd426eeaec9",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0446.png",
+   "bytes": 8359154,
+   "sha256": "6a4593617869ae874048c5457a4d28f5e81ea5c49e7cbcaad1f04dfa35d0215d",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0447.png",
+   "bytes": 8364819,
+   "sha256": "c64d09a76e33e7611e6e273882822b6590788b9b615b64fe0fb7a0f7ddd2b018",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0448.png",
+   "bytes": 8370100,
+   "sha256": "ce30e145ba80c896d7e567715e7346cb190421eacc7881c886ea89eb2d21914e",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0449.png",
+   "bytes": 8373813,
+   "sha256": "5b084bc51d53974cccacbb223c84c3e04320604d37c507acae38b83f11b95dde",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0450.png",
+   "bytes": 8376189,
+   "sha256": "856fa1386cc5ba7872b1400347e3d15d39f8b7716ae47f8e0fa3fd53473e7eae",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0451.png",
+   "bytes": 8379609,
+   "sha256": "100f1e6bec92d8e86e429310be1dc288cbd60f0b1bf51744206ea394ff274b10",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0452.png",
+   "bytes": 8385764,
+   "sha256": "b863edf2a799cbc43eb372309e4786e48b19f4ae7ae010b357a32bdcb0b83a60",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0453.png",
+   "bytes": 8388444,
+   "sha256": "047da0f0658e23100e33be0f0522eeba631229877de61549e2baae32263a5000",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0454.png",
+   "bytes": 8395045,
+   "sha256": "b9609e03bd532d8ad9f09b898c12d9f5b27fd8ccfe01cc0326c7e54987fbcb2e",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0455.png",
+   "bytes": 8398573,
+   "sha256": "3f9202e21bd9a1e76c9a4b6f5a10674c32710cdf920079258d4716dbd9ed68b5",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0456.png",
+   "bytes": 8402049,
+   "sha256": "6ba55371da064b98dc772a8d63b2d0cf03e516e994f164c60cee805c06f02bde",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0457.png",
+   "bytes": 8403036,
+   "sha256": "aca6c527517272b7b3b7fe13331ca77d9d5231e9e55770c8fad71670c860dd21",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0458.png",
+   "bytes": 8406587,
+   "sha256": "b4dfeb77c05f32bff6f550cfa4b3214712a840cae0f87b3b5ab3dcc755bc80e7",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0459.png",
+   "bytes": 8408799,
+   "sha256": "a3b5b34c8420e42e095ace49ea154bd900a6a0088586806d465815f6f6ad42a6",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0460.png",
+   "bytes": 8411430,
+   "sha256": "2c3c8dfb4fe4651333859e1627b72ef9b9a8aa32263d96e777d9790030180cbb",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0461.png",
+   "bytes": 8414187,
+   "sha256": "9fce035479c50882df40cbed9fc230928799ba022e142c8182537223fbeab337",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0462.png",
+   "bytes": 8415754,
+   "sha256": "4200a1ad1a6670bbf1c315e7ad8cab884033688c12c2685639d09d2283524628",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0463.png",
+   "bytes": 8414150,
+   "sha256": "9b42e7057b9aaf3f98c3be1aebd123b41ca572d99ccf776d53c1caff8797dfd7",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0464.png",
+   "bytes": 8415917,
+   "sha256": "0b3494c54eb1d418b2ae027e2381dc2b711d2a802493243bc27cf4cc22054d1f",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0465.png",
+   "bytes": 8415547,
+   "sha256": "5919c11b16b742fae278fd27d7086ee5cd686984baee1e9a6d0199b57c8be145",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0466.png",
+   "bytes": 8412855,
+   "sha256": "4c299ac5bf7572cf826fdf27f2a11d94bf34631c60fc8ff1a8cf4837fca74be0",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0467.png",
+   "bytes": 8415094,
+   "sha256": "e9de9abc48f5a2438b4dc40f317fe09204e4b4680ac41846299cc9275fee8f00",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0468.png",
+   "bytes": 8411613,
+   "sha256": "1635ae825bb5d1acb0eb989d97a9739fdd8b6eeed68d370e5b7d32751e15fb1d",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0469.png",
+   "bytes": 8413667,
+   "sha256": "01f03a2a744a671791f119dc50e17daaf767d9fb47a71436b9bc637a5aa74977",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0470.png",
+   "bytes": 8411149,
+   "sha256": "915c900260c51347b8ea3ccad158af0e46dbe564405705978204bfa180f2353d",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0471.png",
+   "bytes": 8413225,
+   "sha256": "53b709112a864b298ec6aa22f21d38a0421f8792d219e71a819e6b289ea0514c",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0472.png",
+   "bytes": 8409678,
+   "sha256": "12a333dd6807c1a22bf4867bbdbcbe5c336298369c1d9fb99ca487125ab6b387",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0473.png",
+   "bytes": 8408427,
+   "sha256": "508d2e127e02ea8af571308466cfe2ecf333c6957d1df1ea1af395df968e9969",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0474.png",
+   "bytes": 8404853,
+   "sha256": "b7de4cbae89b90e4feafbf69cee520ad1a838dd997ecdda93b34f41f5abfd59e",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0475.png",
+   "bytes": 8404430,
+   "sha256": "30eda6bcacbfc13ce72732c421ee54f52a035448a83305b3dd0757ef06572a59",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0476.png",
+   "bytes": 8401648,
+   "sha256": "c0a7c2c06d9ef31ac86011c060959cef91c4e57b63c963e3244258fcc77e9853",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0477.png",
+   "bytes": 8402741,
+   "sha256": "17e50ff0e09b83ef5c5b0a5c95e2aabc1d8b132b2fa14ca406542a2e00b8d3b3",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0478.png",
+   "bytes": 8400789,
+   "sha256": "f3b7c9df0c39c1d29e3d5d483dc245d69a4d14508a26ecea3ffe2e9a62b1a773",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0479.png",
+   "bytes": 8399808,
+   "sha256": "0eab29bd5f97a272115ab50bf3f3e7a7f498449bf144690efb0a674ea26d961d",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0480.png",
+   "bytes": 8397110,
+   "sha256": "2bf41918a1ddfc9258ad6b5341b1fbe63733e9f2160e02d348c1ed754dcf9c01",
+   "archive": "Strata_05_S03_0385-0480.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0481.png",
+   "bytes": 8397932,
+   "sha256": "4a77fa10b4b01e55309cf42873f111db73c256e608c1b7c63fc15145dd7c441c",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0482.png",
+   "bytes": 8395785,
+   "sha256": "2920088483fdf20d02d076c4532081931e09f7ec7d0b0a0576e8a7f71aca5b44",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0483.png",
+   "bytes": 8396873,
+   "sha256": "5b0b1ae36f1247bb9f6f8c13d9566abe05a4c919b6440cbd425b5319eaac46fd",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0484.png",
+   "bytes": 8398084,
+   "sha256": "2b58067ec284551f909ffd604e2a0a601cd983ca7e28a8a5885ddd01371f0c20",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0485.png",
+   "bytes": 8397147,
+   "sha256": "2e83a6251f691296a1b9f2661d93991008feb190b76855f962d7f8c8ddbac243",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0486.png",
+   "bytes": 8399345,
+   "sha256": "879d2c9f80b1bb13116118dd30c42b780b9b1a9250949a2a11380d102b4976a4",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0487.png",
+   "bytes": 8400465,
+   "sha256": "87384549df354987e466a3468712fe8efb4fd03010800eb77313554a1d59c199",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0488.png",
+   "bytes": 8400078,
+   "sha256": "bca9b54b876655a0d461ddee802d0959435476b9392a94af6b14405bf373c190",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0489.png",
+   "bytes": 8402848,
+   "sha256": "3c861489dd345143e04649937576656c26fdefe008064bfeefd2f845a9be1021",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0490.png",
+   "bytes": 8404146,
+   "sha256": "424a78b9deb2e68c04a45d68a4377dac93e44fa0d35416db48c9d9ad33c0ffdf",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0491.png",
+   "bytes": 8404625,
+   "sha256": "6eb841c72152563ed05dff23d9ece5c89d3a6299af55faff92761b9244e762c0",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0492.png",
+   "bytes": 8406968,
+   "sha256": "7dc14165ce133d65092ed5f7a2c0deada3a08ebcb7d0f8fbf1a8db6582c422ef",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0493.png",
+   "bytes": 8409532,
+   "sha256": "1f0e03a24130d570884d71feae9413974fbdb65df0547afa6fcb18f5f13e600d",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0494.png",
+   "bytes": 8412961,
+   "sha256": "b9c3742ef02bcf54a5fcfb08a0de3e81d175143957e11c8ea668a5e98b9db32c",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0495.png",
+   "bytes": 8415966,
+   "sha256": "a9b7c87309ef1f4d858b46950283bbf2f350002913ab29d9e68dd6f877b887b0",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0496.png",
+   "bytes": 8423112,
+   "sha256": "0240f2215b7338996cb9f7c89c48c122a0ddf70a43863bf36707ac3b65bd21c1",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0497.png",
+   "bytes": 8429631,
+   "sha256": "d361e5de6a650479dd2d1598236cea7e2e7b7aba3300018b38b2f858bb3be4f4",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0498.png",
+   "bytes": 8435954,
+   "sha256": "81ed2edd6ca008fc0c3ee8aaca09c3cb75160efe2ac90f54b20fcc7392a0fa7a",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0499.png",
+   "bytes": 8442735,
+   "sha256": "9ec868067c8ee9e4928d01c38c57cefc45d2e51ffd04432a2897c8af8dfc4f6d",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0500.png",
+   "bytes": 8452929,
+   "sha256": "e49d43b469b92087162a37ec16d60d6eb83347ce7beeb4450eac4379eea05617",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0501.png",
+   "bytes": 8465295,
+   "sha256": "42a441f98e872db719092b15847b2d8b7af8d169a0a1a5495f2dae4c2239d32b",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0502.png",
+   "bytes": 8471503,
+   "sha256": "cd86bed2d6f98e4a0206afa68e708bcf20a11a92ae20af166e3664ebd4439f71",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0503.png",
+   "bytes": 8480965,
+   "sha256": "8ee9e2cb25df398016d2897dd0dbb154d50a9dd19ed5aad948976bd1b3eb8a74",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0504.png",
+   "bytes": 8490715,
+   "sha256": "7a688ec60574ac90bfaaf6f7883298f7c3666b61ac4df65aaab2d7a57acf33cd",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0505.png",
+   "bytes": 8498107,
+   "sha256": "6c20a2107ee3d7588dd7111481a44380d45ba408d63c56f0f7574b3d5e36e6de",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0506.png",
+   "bytes": 8506654,
+   "sha256": "dfa75b9b303d0175c49da28ef66f9972c32a7e6d2dae5bfbbae8ef931ecc2dd8",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0507.png",
+   "bytes": 8511028,
+   "sha256": "31cd0795b521934bc843695efbfdffca509e1348a69f48244bf8a2d04b6c815a",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0508.png",
+   "bytes": 8520053,
+   "sha256": "ce42beb310bd87e7d48e7ac7c2c5a86109d0a021211b61170e5fc975481b44aa",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0509.png",
+   "bytes": 8530854,
+   "sha256": "37b80e6b9148d256ff76ce7cee7e3d3afc8a555f08ff466f06f7cb9f25460dc5",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0510.png",
+   "bytes": 8540971,
+   "sha256": "1c894f7817ef6b2f93cbbc30b002a8e34b7ed0cb220604fca1eb84a800161346",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0511.png",
+   "bytes": 8549266,
+   "sha256": "d71b48def8d46c22f12ecb245a361209f11563c565001abf0bf18b83749385a6",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0512.png",
+   "bytes": 8563041,
+   "sha256": "bb4b90bbe3505c0dc034b9c9f282f0f74b22c1ae810e59ce697ee2c9adf16f01",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0513.png",
+   "bytes": 8571289,
+   "sha256": "6ffc62967516336d49b8ccbc98adfb6c9ce35689af4b9c13c1317f214b6efcec",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0514.png",
+   "bytes": 8583673,
+   "sha256": "2c2a78152a94137debabc59c7cd5b1192fd9e92623928817ff9ecbfcdf164194",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0515.png",
+   "bytes": 8595331,
+   "sha256": "a200c500a2cdd86fb6ec3051f77b7a37e0b1242125e06f70d7ff26f4e0fed599",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0516.png",
+   "bytes": 8605327,
+   "sha256": "fe9e312fb539e0ebb62a3eabfe229f498749badecff37349cb092eede7ef4cbc",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0517.png",
+   "bytes": 8616352,
+   "sha256": "beb4ac712aa20828139ec7126193549a361727f86af21cbd5331e7503345f8f0",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0518.png",
+   "bytes": 8624067,
+   "sha256": "b4bb0bcde337f53692352716dbc4d2380861c40950b443e7b5909dfac652991f",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0519.png",
+   "bytes": 8631722,
+   "sha256": "a434b11cfc4d117cc4ec0b19d1792a590d35500bc363dcc26103f1d717ee1d31",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0520.png",
+   "bytes": 8638340,
+   "sha256": "701914e04e868f363c94ea9a7c0a37bb008e140d41c8a7f4b5bf3bf2d187f8ce",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0521.png",
+   "bytes": 8647916,
+   "sha256": "bc26c0be368b0833acb2d76311b6e63b054adb7cb603ec0c2ec7752f9d3bebb6",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0522.png",
+   "bytes": 8657528,
+   "sha256": "43d508cc7aa4244b50448b9e32ef94ff0fcf0f876607c842d2e77f2a3c87da13",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0523.png",
+   "bytes": 8662914,
+   "sha256": "b77fdc3ea999b381cd98d9970e4aa71444c3cc9fb5d946508a41df10d9cdeadc",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0524.png",
+   "bytes": 8673533,
+   "sha256": "210eb59c5e8e0c1aabe3506a4749b45b8feccf5a6d91a4848bdfb590470cf1ff",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0525.png",
+   "bytes": 8683047,
+   "sha256": "b9656daa62fa987aa8411b6786217680a65f7a2cfa4978d3a411d9a75f004afd",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0526.png",
+   "bytes": 8688270,
+   "sha256": "c7dfcb2d2e031d192be8580f1ffc9f77b4c3926bc7ce2c4201993f768bc92e14",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0527.png",
+   "bytes": 8697905,
+   "sha256": "109cb4268940c32e94bfe10c4d8ce5ddd0edb3a7bc10479a336d2bb6e5586a28",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0528.png",
+   "bytes": 8702618,
+   "sha256": "4c3287a7a5179c03dc18e43ad97c7e9b87a2366a8ecbb8ef40380b3755de72de",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0529.png",
+   "bytes": 8709445,
+   "sha256": "4d8a4fade2510c4e874b2993b64d90fe5448d83432517fd2593e6c95f28535f8",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0530.png",
+   "bytes": 8719192,
+   "sha256": "289c969bd2d8b26039f6052ae39455757f181a3cfc739d455ff61a2a24ae2c98",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0531.png",
+   "bytes": 8725109,
+   "sha256": "9231b9d61d64e579eb77b9f54f9423aa39b0a16001386181aeb1438a03e36bb4",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0532.png",
+   "bytes": 8731487,
+   "sha256": "36c3170862375cf05d2e7aa62529ca420310423e2e6105f51f420b9b5e3f1198",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0533.png",
+   "bytes": 8737457,
+   "sha256": "bf24352f968ac189f53e995ee1aaffb3debd7267b07b6d45a09e27ee036d2971",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0534.png",
+   "bytes": 8745101,
+   "sha256": "bcc43976bcf3a31cb512de711504136f2b9ab479c77243f2412a79b6c3091870",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0535.png",
+   "bytes": 8752054,
+   "sha256": "038e58385d4cd17e764011586be746acbcd57051735c2079cc117032c1b55f3f",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0536.png",
+   "bytes": 8761224,
+   "sha256": "1e9e274fefc84ad5ad16e3f78214dce9054831deb785deb6e9df1e946da84def",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0537.png",
+   "bytes": 8764770,
+   "sha256": "e0c67b588da72eb8b9c3e164501b82b3d3fd51d01291baedff9540092b6fe6bc",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0538.png",
+   "bytes": 8770530,
+   "sha256": "f1125810c02516560fc052897359a918d73b6cadf7187cfa8eaa7debe2426d88",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0539.png",
+   "bytes": 8775685,
+   "sha256": "99be70c48c2b04fa43c9dbfd0a569e62efa52cafdffaf836c9c2c3b758b480e4",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0540.png",
+   "bytes": 8778330,
+   "sha256": "3c04ed053336e2f15f3d1197ff7bdf35a9554402ed9204d46a2cdcd61864adc6",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0541.png",
+   "bytes": 8777068,
+   "sha256": "0048f74e8572aa70666e8bbfbaab1c38048ca783c638fa8dcf1fc2f8647c9d76",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0542.png",
+   "bytes": 8776594,
+   "sha256": "5fa88ef081ba7c1714fe0b9edbfc0347cf47b35607e13f75428013bdafb52a39",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0543.png",
+   "bytes": 8775327,
+   "sha256": "4841b58375d9f05539dd795acacf8306af62936ec8b24bdb3616f92359d32464",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0544.png",
+   "bytes": 8775777,
+   "sha256": "0c9d2a861750fd4b808ae37bdefae1edf73c66e377438050129bde35d5f43f39",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0545.png",
+   "bytes": 8771093,
+   "sha256": "9697f3954848e6df2a5434fb6e1c7a5574d5b02cb835bfb0bb59f750bf4cbeba",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0546.png",
+   "bytes": 8769086,
+   "sha256": "36b8e53d9fb8cfb8e6829b7d029102ca3dd8a284fe29504134be685d6bb98720",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0547.png",
+   "bytes": 8771638,
+   "sha256": "ccc321fc166b0bbac7523c56b69c0381edf6b41b43897e6a1b49fdef2c9288ef",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0548.png",
+   "bytes": 8771553,
+   "sha256": "75884a6761be7b6b6ac298f46f2606c61fe2509eef796c36c218a51c88a9e968",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0549.png",
+   "bytes": 8776504,
+   "sha256": "a6b28bebe4fe4e8eb55f6e42ab9ccdfa523a2d4bfa1df5aeaa44f4cc4adfce6b",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0550.png",
+   "bytes": 8782114,
+   "sha256": "3b571255b767d58ee8d6e26d210d0788153f26e12cb2f91123d6d9d1e23d1fd3",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0551.png",
+   "bytes": 8787312,
+   "sha256": "a1a281416f55cfe10d4757c8a41d271564d3250417d879bfeeb81a97905113ae",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0552.png",
+   "bytes": 8793784,
+   "sha256": "c2e3554124a859d8780e46738db712c3d3b07f2238dd5f247975d1b0609ef4f4",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0553.png",
+   "bytes": 8796082,
+   "sha256": "8374fd4ea7516c0a1e7fb30ecc24473c44828d953f99f6bb00002d949ab099ad",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0554.png",
+   "bytes": 8796906,
+   "sha256": "a5f12996da229037c5912e0a2f0efad00f947fafd860e7ac5f81c3685726cb4b",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0555.png",
+   "bytes": 8797407,
+   "sha256": "d7a2d35efd4951393f82fc268a7ff35af67593445ba015340272f223597a87d6",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0556.png",
+   "bytes": 8798161,
+   "sha256": "865c39c5ef2ee8a7f9dc2094567e88e3a830e59a58af6d4d60f264ce04779f24",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0557.png",
+   "bytes": 8798254,
+   "sha256": "30e1ba52bf956a78a30fa2a367227d381053405b50fc5c546817b0f8a72e2844",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0558.png",
+   "bytes": 8793249,
+   "sha256": "33043e71c65709dd794727cea695023524de06292896d0bbe7cf3517875ee131",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0559.png",
+   "bytes": 8787935,
+   "sha256": "0c719101f07bee071e09a7a3f8cc9e2ea784ee3004ffd9615ad807cf36110855",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0560.png",
+   "bytes": 8788367,
+   "sha256": "938ff6bd965865c9e4b7a59cb97ed5d7da2e08749e00504c70b84a41c4636720",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0561.png",
+   "bytes": 8785820,
+   "sha256": "5d13b5f56d03dfc2c7e696db435a75bc0e4d51195e5c4ae2d8347eb1876e82f9",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0562.png",
+   "bytes": 8782266,
+   "sha256": "5aeb5e225469e75f4c6986727e2a58273c3fcfb00c64d03f20fecfb223883d13",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0563.png",
+   "bytes": 8780895,
+   "sha256": "95445c020edf1777cba01e14cd414ffcb59718ba6c21e1dd4e7ac131fb6e8d5b",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0564.png",
+   "bytes": 8775963,
+   "sha256": "c8f72dcaa8e757358bb0db32bb07554c902251920e818c2f170ddb3aa1814d3a",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0565.png",
+   "bytes": 8774463,
+   "sha256": "a951c3c58e30d6d80ec5cb2dc694beb11d1250aede57ff8daa49125188162cac",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0566.png",
+   "bytes": 8775039,
+   "sha256": "682ebdd6b95fb4478cd476044ab8289be9342eafa2eec4f5c6da0f99c90ca5c8",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0567.png",
+   "bytes": 8774079,
+   "sha256": "f2a98ab4c2e2e896c36da3cc1644a6f7c96a8abdb4fc7f8e2e0277491d297087",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0568.png",
+   "bytes": 8774010,
+   "sha256": "d8eb42b7bba9b8bbe0aa6bf549cf7088e5cd71bda34887f577526f45bc957602",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0569.png",
+   "bytes": 8768417,
+   "sha256": "b6a4bb91ebb315262010f17f12929fa8df7a6da2808a05b5b1babb0de54b5e67",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0570.png",
+   "bytes": 8761059,
+   "sha256": "7aaf5799322d54f53931bfd4c1ed0d6469646935b357e967c22fd567e150e18a",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0571.png",
+   "bytes": 8757373,
+   "sha256": "89eed8e0c1163acbbb0bf44248476863453a3024c72de68fb4a14b8bc63c7fc5",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0572.png",
+   "bytes": 8752972,
+   "sha256": "c4a7adf77ffbe85ce68e0cfaea3aa766431630ac38d7e70f0ffd4c80feeba91c",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0573.png",
+   "bytes": 8750169,
+   "sha256": "023c59cef2d8736d00900a1359ac9148044bb5457d70c5516178913941ebc5e5",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0574.png",
+   "bytes": 8748273,
+   "sha256": "6da2b3d81325cf95714d6ba55fbf7665fdedc51dc8af0702e0bf45720ab7d7dd",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0575.png",
+   "bytes": 8743724,
+   "sha256": "5166ead1dd5a20e7b4c82fd341c1607447417d29b35c1544222c8177be0fb8bb",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render/S03/S03_0576.png",
+   "bytes": 8742560,
+   "sha256": "a0d3ef86ba35e0927533a1233e9b11ae1b4ef4a06251679a39857381edd3fa59",
+   "archive": "Strata_06_S03_0481-0576.zip"
+  },
+  {
+   "path": "04_render_index.txt",
+   "bytes": 803,
+   "sha256": "b3fb8964ee52df428ec78906ac5248818434a849e5997b0195a07548c729b833",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "05_edit/Encoding.txt",
+   "bytes": 3028,
+   "sha256": "c3fc23c22faddd0786be083ae6b8413311f46c0f12da56813cdc176abcabea4a",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "05_edit/join.txt",
+   "bytes": 66,
+   "sha256": "5b482b9bc6edfb0002fa37841d0d715ef5b8fcdf644ac2da240084ceb4b52392",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "06_audio/Silent.txt",
+   "bytes": 91,
+   "sha256": "5401358c92f08ebf15002d4a442ea12b811b543769fba42366a4121b85733cb2",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "07_output/Strata_1080p24.mp4",
+   "bytes": 40150730,
+   "sha256": "e84fb0cac15e270497c04a27a2d0a84a97e12e8d4d7a1a5831ac9e982c19f89d",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/Build_check.txt",
+   "bytes": 2430,
+   "sha256": "ac16501bc52b1833a64906860e9c770f3fdff2b8e101c122b965cdb7cd93198a",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/Frame_guide.csv",
+   "bytes": 1096,
+   "sha256": "ef1c93dab7b606ec678680333f903d4d01717c54609eb45a8ac98627fac1e419",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S01_compare.jpg",
+   "bytes": 506932,
+   "sha256": "7e8f23479ad5ac37aeee140a2f4fbd93b81daa68ad52fa8848a582798bbc719e",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S01_contact.jpg",
+   "bytes": 449093,
+   "sha256": "9a0984881047b097318a96ca8805545ed1515d1df9106962581985a3e2cb47a3",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S01_proxy.mp4",
+   "bytes": 868639,
+   "sha256": "83922a70d2697e3ce37c415f5cddd721b406ac9f7b7afcfa002004453f47ac14",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S02_compare.jpg",
+   "bytes": 364467,
+   "sha256": "1c8b36c6cdd34ca93477cd124104f1d148bce096836059415ffb0efe748631f3",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S02_contact.jpg",
+   "bytes": 366385,
+   "sha256": "4776862e30da1b93548774a22811603a048c89884b5d034e94f8409881ffa796",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S02_proxy.mp4",
+   "bytes": 2393571,
+   "sha256": "b8d82a2d848e6c7c7ecb3864c7992f590c1b139da7d5d016eb13fb9c305b5f32",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S03_compare.jpg",
+   "bytes": 405771,
+   "sha256": "0597848169870850e668a144dd4c1ac5b55134b4e55215708f98814310b95c01",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S03_contact.jpg",
+   "bytes": 381179,
+   "sha256": "5f5739eaaedb048a7f57f77ddee7a66448288596e3ba2e1fec2356442f5d1f2c",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/S03_proxy.mp4",
+   "bytes": 1525590,
+   "sha256": "ca6b50e041013b03f971b86f7d47770985716eae08db9ece01c78653da4dd18b",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "08_preview/Stack_alignment.jpg",
+   "bytes": 520226,
+   "sha256": "9e65f6f439e8330b8735f98e5cc2af9112ff1a1aa9b0de984c9ac1b6af715084",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "BOM.csv",
+   "bytes": 948,
+   "sha256": "2ab2922a6887c0356c1f66e0df557f5dee4aee6af306cde7ce756232fc602abf",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "Delivery_Annex.txt",
+   "bytes": 1078,
+   "sha256": "e36dc8cbbbd6e1a8c92a33727deb7d98505bb195334e4d751b81f0b4ad56126f",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "README.txt",
+   "bytes": 2719,
+   "sha256": "444f29a8ceb83d6b014bcde74447ea17c936fbf49b9a93bfa29c3d7ad74333e7",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "Rights.txt",
+   "bytes": 1576,
+   "sha256": "585cacda49462063fc29affcd8bc5294ba41f1abb6e8d0c81d56ad7723979d02",
+   "archive": "Strata_00_Studio.zip"
+  },
+  {
+   "path": "shotlist.csv",
+   "bytes": 757,
+   "sha256": "2b159c52e27b56650fb52c584dea8bf683c810279cf24fe426b18681c5f01e7b",
+   "archive": "Strata_00_Studio.zip"
+  }
+ ],
+ "note": "Public verification extract only. Authoritative manifest and rights exhibit are in the original encrypted archive. No license to the public."
+}

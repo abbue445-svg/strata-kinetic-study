@@ -1,0 +1,7 @@
+类别,内容,来源,范围,证据
+三维资产,鞋体、纹理、材质、布光、灯光、骨架、相机、动作,AbuMotionStudio，使用 Codex 辅助实现,按订单授权,01_project/Strata.blend + 02_assets/object_list.csv
+帧序列及视频,原生渲染，编码与分镜小样,本单工程，Blender 与 FFmpeg,按订单授权,shotlist.csv + 05_edit/Encoding.txt
+委托方输入,题材及交付规范,本单任务说明,按本单用途,原委托单
+第三方资产,无第三方预制模型、图片、品牌贴图、声音、动作或视频,0 项,无需额外素材许可,02_assets/Inventory.txt
+制作工具,Blender 5.2.2 LTS / FFmpeg 9.0.2 / OpenAI Codex / Python / OpenCV / Pillow,本地工具或在线服务，不随交付再分发,权利归各自权利人,08_preview/Build_check.txt
+资料排版,Arial、Consolas、微软雅黑,本机字体，仅在检验页作为栅格图示使用,不交付字体文件,08_preview/*.jpg

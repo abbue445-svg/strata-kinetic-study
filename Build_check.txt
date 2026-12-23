@@ -1,0 +1,18 @@
+STRATA   /   STRATA    工程核对说明
+
+制作使用官方签名有效的 Blender 5.2.2 LTS，构建 d13f752e3b9c，Cycles，色彩管理 AgX / Medium High Contrast。正式序列用 OptiX，采样上限 12，自适应阈值 0.048，启用去噪。工程自身保留 CPU 选项，未要求收件人配置 GPU。FFmpeg 9.0.2 编码。
+版本依据 https://www.blender.org/download/releases/5-2/ ，本地亦可通过 Blender 的“关于”确认构建信息。
+
+在本机新建空目录，单独复制 01_project/Strata.blend，使用出厂设置、禁用自动脚本，无外部缓存与素材文件的条件下重新打开。源工程与副本 SHA-256 一致，未检测到引用的外部文件、链接库、自定义驱动或嵌入脚本。此为同一工作站的路径迁移测试，收件方仍可在自己的机器上复核。
+可在 01_project 下逐条复核。从全局帧号指定对应镜头，正式文件不会被以下命令覆盖。
+blender -b --factory-startup --disable-autoexec Strata.blend -S S01 -o //verify/S01_ -f 48
+blender -b --factory-startup --disable-autoexec Strata.blend -S S02 -o //verify/S02_ -f 240
+blender -b --factory-startup --disable-autoexec Strata.blend -S S03 -o //verify/S03_ -f 480
+
+CPU 独立复渲与正式 GPU 序列逐通道计算。数值针对原始 RGB16 图，对比页为缩放的可视化副本。
+S01    第 48 帧    PSNR 73.80 dB    MAE 0.00430 / 255
+S02    第 240 帧    PSNR 74.25 dB    MAE 0.00358 / 255
+S03    第 480 帧    PSNR 76.36 dB    MAE 0.00290 / 255
+
+三场景均有可动画的相机及六组受控运动。3 份 Alembic 已逐一回读，运动交换使用方式见 03_cache/Playback.txt。1–576 帧逐帧记录轨迹。鞋尖、足弓、后跟相对鞋面比对，取第 1 帧为装配基准，复位帧最大位置偏差 0.0000019 毫米。接地时分块外底实测最低点距地面 0.02538 毫米。第 264 帧各层相比鞋面由上向下位移 29、60、100、143、175 毫米。这里检查刚性装配与采样点，未作材料性能或物理碰撞认证。
+原图逐一确认 1920×1080、PNG RGB 每通道 16 位并完整解码。共 576 张，SHA-256 逐张不同。正片为单一 H.264 视频流，24/1 fps，无音频，实测 24.000000 秒，解码得到 576 个不同画面。三条小样各有 96, 288, 192 帧。镜头内对 573 对相邻帧做灰度差及特征点前后向跟踪检查，预定切点为 96→97 与 384→385。
