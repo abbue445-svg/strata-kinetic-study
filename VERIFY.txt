@@ -1,0 +1,31 @@
+STRATA   /   production evidence
+Blender 5.2.2 LTS (build d13f752e3b9c)  |  Cycles  |  Windows x64  |  Python 3.13.14  |  FFmpeg 9.0.2
+
+Run after combining the extracted directories. No external Python packages are required.
+
+> python check_delivery.py Strata_BA036
+File hashes verified: 610
+S01 1 96 96 PNG RGB16 1920x1080 24fps
+S02 97 384 288 PNG RGB16 1920x1080 24fps
+S03 385 576 192 PNG RGB16 1920x1080 24fps
+Total distinct PNGs: 576
+Duration from frame count: 24.00 s
+All checks passed.
+
+> ffprobe -v error -count_frames -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,nb_read_frames,duration -of csv=p=0 Strata_BA036/07_output/Strata_1080p24.mp4
+h264,video,1920,1080,24/1,24.000000,576
+
+Control points relative to the upper (maximum return delta, mm): 1.862645149230957e-06
+One reset-factory CPU rerender per shot against the OptiX production frames
+S01  48  PSNR 73.80 dB  MAE 0.004299 / 255
+S02  240  PSNR 74.25 dB  MAE 0.003583 / 255
+S03  480  PSNR 76.36 dB  MAE 0.002897 / 255
+
+> blender -b --factory-startup --disable-autoexec Strata_BA036/01_project/Strata.blend --python-exit-code 1 -P probe_project.py
+Output (STRATA lines)
+STRATA Blender 5.2.2 LTS d13f752e3b9c
+STRATA Missing external dependencies: 0
+STRATA S01 1 96 objects 233 bones 6 camera CAM_S01 samples 96
+STRATA S02 97 384 objects 233 bones 6 camera CAM_S02 samples 288
+STRATA S03 385 576 objects 233 bones 6 camera CAM_S03 samples 192
+STRATA Project checks passed.
